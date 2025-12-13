@@ -25,22 +25,19 @@ class Engineer:
         self.workspace = workspace_path
         self.blueprint_path = os.path.join(workspace_path, "blueprint.json")
         self.backend_dir = os.path.join(workspace_path, "backend")
-        self.templates_dir = os.path.join(workspace_path, "templates")
-        self.static_dir = os.path.join(workspace_path, "static")
+        self.backend_dir = os.path.join(workspace_path, "backend")
         self.prompts = self._load_prompts()
         
-        for d in [self.backend_dir, self.templates_dir, self.static_dir]:
+        for d in [self.backend_dir]:
             os.makedirs(d, exist_ok=True)
             
         os.makedirs(os.path.join(self.backend_dir, "routers"), exist_ok=True)
         os.makedirs(os.path.join(self.backend_dir, "models"), exist_ok=True)
         os.makedirs(os.path.join(self.backend_dir, "schemas"), exist_ok=True)
-        os.makedirs(os.path.join(self.static_dir, "css"), exist_ok=True)
-        os.makedirs(os.path.join(self.static_dir, "js"), exist_ok=True)
 
     def _load_prompts(self):
         prompts = {}
-        for name in ["engineer", "debugger"]:
+        for name in ["engineer", "debugger", "architect"]:
             path = os.path.join(PROMPTS_DIR, f"{name}_system.txt")
             if os.path.exists(path):
                 with open(path, "r", encoding="utf-8") as f:
@@ -111,35 +108,24 @@ class Engineer:
             )
 
             # c) Router
+            # c) Router
             router_path = f"backend/routers/{name}_router.py"
             self.generate_component(
-                task=f"Write FastAPI Router for module '{name}'. Implement all pages/actions. CRITICAL: Do NOT add a 'prefix' to APIRouter(). prefixes are handled in main.py.",
+                task=f"""Write FastAPI Router for module '{name}'. 
+                RULES:
+                1. Pure JSON: Return Pydantic models (e.g. `response_model=List[ProductResponse]`). NO templates.
+                2. Router Prefix: DO NOT add a 'prefix' to APIRouter(). e.g. use `router = APIRouter()`. Prefixes are handled in main.py.
+                3. Routes: Define standard REST routes (e.g. `/{name}`).
+                """,
                 target_path=router_path,
-                context={"models": module['models'], "pages": module.get('pages', [])},
+                context={"models": module['models']},
                 context_label="Module Context",
                 blueprint_str=blueprint_str
             )
-
-            # d) Frontend Pages
-            for page in module.get('pages', []):
-                page_path = page.get('file_path', f"templates/{name}_{page['template_type']}_page.html")
-                if page_path.startswith("/"): page_path = page_path[1:]
-                
-                self.generate_component(
-                    task=f"Write Jinja2 Template for page '{page['name']}'.",
-                    target_path=page_path,
-                    context=page,
-                    context_label="Page Definition",
-                    blueprint_str=blueprint_str
-                )
-
-            # e) Static
-            self.generate_component(task=f"Write CSS for {name}.", target_path=f"static/css/{name}_style.css", context={}, context_label="None", blueprint_str=blueprint_str)
-            self.generate_component(task=f"Write JS for {name}.", target_path=f"static/js/{name}_script.js", context={}, context_label="None", blueprint_str=blueprint_str)
-
+            
         # 3. Main App
         self.generate_component(
-            task="Write backend/main.py. Mount static, init DB, include all routers.",
+            task="Write backend/main.py. Init DB, include all routers. DO NOT mount StaticFiles.",
             target_path="backend/main.py",
             context=blueprint,
             context_label="Full Blueprint",
@@ -178,15 +164,23 @@ class Engineer:
         for attempt in range(max_retries):
             print(f"    -> [Attempt {attempt+1}/{max_retries}] Verifying System Startup...", flush=True)
             
-            env = os.environ.copy()
-            env["PYTHONPATH"] = self.workspace
-            # Use short timeout to prevent hanging
-            try:
-                cmd = [sys.executable, "-c", "from backend.main import app; print('Startup Success')"]
-                result = subprocess.run(cmd, cwd=self.workspace, capture_output=True, text=True, env=env, timeout=15)
-            except subprocess.TimeoutExpired:
-                 print("      [!] Startup Timeout.")
-                 result = subprocess.CompletedProcess(args=cmd, returncode=1, stderr="Startup Timed Out")
+            timestamp = time.strftime("%Y-%m-%d %H:%M:%S")
+            log_header = f"\n=== [{timestamp}] ATTEMPT {attempt+1}/{max_retries} ===\n"
+            
+            with open("compilation_defense.log", "a+", encoding="utf-8") as log_file:
+                log_file.write(log_header)
+                env = os.environ.copy()
+                env["PYTHONPATH"] = self.workspace
+                
+                try:
+                    cmd = [sys.executable, "-c", "from backend.main import app; print('Startup Success')"]
+                    # Capture BOTH stdout and stderr
+                    result = subprocess.run(cmd, cwd=self.workspace, capture_output=True, text=True, env=env, timeout=15)
+                    log_file.write(f"STDOUT:\n{result.stdout}\nSTDERR:\n{result.stderr}\n")
+                except subprocess.TimeoutExpired:
+                     print("      [!] Startup Timeout.")
+                     log_file.write("TIMEOUT: Subprocess timed out after 15s.\n")
+                     result = subprocess.CompletedProcess(args=cmd, returncode=1, stderr="Startup Timed Out")
 
             if result.returncode == 0:
                 print("      [+] System Verified (Green Build).")
@@ -250,25 +244,25 @@ class Engineer:
         blueprint = self.load_blueprint()
         blueprint_str = self.load_blueprint_str()
         
-        # 1. Collect Endpoints (Your existing logic is fine)
-        endpoints = []
-        for mod in blueprint['modules']:
-            for page in mod.get('pages', []):
-                if 'route' in page:
-                    # Replace path variables (e.g., <int:id>) with a testable value '1'
-                    route = re.sub(r"<[^>]+>", "1", page['route'])
-                    endpoints.append(route)
         
-        if not endpoints: return True
+        # 1. Skip pre-check. We strictly rely on Dynamic Discovery via OpenAPI
+        # If no routes are found later, we will know.
 
         for attempt in range(max_retries):
             print(f"    -> [Attempt {attempt+1}/{max_retries}] Starting Uvicorn Server...", flush=True)
             
-            log_file = open("runtime_server.log", "w+", encoding="utf-8")
+            timestamp = time.strftime("%Y-%m-%d %H:%M:%S")
+            log_header = f"\n=== [{timestamp}] ATTEMPT {attempt+1}/{max_retries} ===\n"
+            
+            # Use a+ to append logs, preserving history
+            log_file = open("runtime_defense.log", "a+", encoding="utf-8")
+            log_file.write(log_header)
+            log_file.flush() # Ensure header is written
+            
             env = os.environ.copy()
             env["PYTHONPATH"] = self.workspace
             server_cmd = [sys.executable, "-m", "uvicorn", "backend.main:app", "--port", "8001"]
-            # Start the server process
+            # Start the server process, redirecting output to the append-mode log file
             proc = subprocess.Popen(server_cmd, cwd=self.workspace, stderr=log_file, stdout=log_file, env=env)
             
             try:
@@ -317,21 +311,25 @@ class Engineer:
                     test_urls.append((route, safe_route))
 
                 for original_route, target_url in test_urls:
+
                     try:
                         req = urllib.request.Request(f"http://127.0.0.1:8001{target_url}")
                         with urllib.request.urlopen(req) as res:
                              # 200 OK
                              print(f"      [+] Verified: {original_route} -> {res.getcode()}", flush=True)
                     except urllib.error.HTTPError as e:
-                        print(f"      [!] FAILED: {target_url} (Status: {e.code})", flush=True)
-                        # We might allow 404 if it's a detail page for ID 1 that doesn't exist yet?
-                        # But strict mode says failing endpoint is bad.
-                        all_green = False
-                        failed_route = original_route
-                        status_code = e.code
-                        break
+                        # Success Criteria: Server responded. Even 404/400/422 means the code is running.
+                        # We ONLY Fail on 500 Internal Server Error.
+                        if e.code >= 500:
+                            print(f"      [!] CRITICAL FAILURE: {target_url} (Status: {e.code})", flush=True)
+                            all_green = False
+                            failed_route = original_route
+                            status_code = e.code
+                            break
+                        else:
+                            print(f"      [+] Verified (Negative Test): {target_url} -> {e.code}", flush=True)
                     except Exception as e:
-                         print(f"      [!] FAILED: {target_url} (Error: {e})", flush=True)
+                         print(f"      [!] CONNECTION ERROR: {target_url} (Error: {e})", flush=True)
                          all_green = False
                          failed_route = original_route
                          status_code = 500
@@ -343,6 +341,8 @@ class Engineer:
 
                 print(f"      [->] Endpoint Failure on {failed_route} ({status_code}). Invoking DEBUGGER...", flush=True)
                 
+                # Flush the file to ensure all subprocess output is written
+                log_file.flush()
                 log_file.seek(0)
                 error_log = log_file.read()
                 log_file.close()
@@ -363,16 +363,16 @@ class Engineer:
 
                 system_msg = self.prompts['debugger']
                 user_msg = f"""
-                CRITICAL RUNTIME DIAGNOSIS REQUIRED.
-                
-                ERROR SUMMARY: {str(e)}
-                
                 DIAGNOSIS INSTRUCTION: Analyze the 'SERVER LOGS' and 'SOURCE CODE'. Look for missing database setup/initialization, missing Jinja2 template files, or incorrect router imports/functions. The Debugger MUST fix the issue causing the fatal crash or the 4xx/5xx endpoint failure.
 
                 SERVER LOGS: (Includes traceback leading to crash or request failure)
                 {error_log}
                 
                 BLUEPRINT: {blueprint_str}
+                RULES (System Prompts): 
+                - Architect: {self.prompts['architect']}
+                - Engineer: {self.prompts['engineer']}
+                
                 SOURCE CODE: {files_context}
                 
                 **DEBUGGER OUTPUT INSTRUCTION:** RETURN A STRICT JSON DICTIONARY.

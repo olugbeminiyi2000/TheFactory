@@ -1,0 +1,1445 @@
+
+=== [2025-12-13 22:03:42] ATTEMPT 1/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py", line 3, in <module>
+    from .database import engine, get_db
+ImportError: cannot import name 'get_db' from 'backend.database' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\database.py)
+
+
+=== [2025-12-13 22:03:52] ATTEMPT 2/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py", line 4, in <module>
+    from .routers import crm
+ImportError: cannot import name 'crm' from 'backend.routers' (unknown location)
+
+
+=== [2025-12-13 22:03:59] ATTEMPT 3/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py", line 4, in <module>
+    from .routers import crm_router
+  File "C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\routers\crm_router.py", line 4, in <module>
+    from ..models import Lead, Contact
+ImportError: cannot import name 'Lead' from 'backend.models' (unknown location)
+
+
+=== [2025-12-13 22:04:02] ATTEMPT 4/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py", line 4, in <module>
+    from .routers import crm_router
+  File "C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\routers\crm_router.py", line 4, in <module>
+    from ..models import Lead, Contact
+ImportError: cannot import name 'Lead' from 'backend.models' (unknown location)
+
+
+=== [2025-12-13 22:14:54] ATTEMPT 1/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 22:14:54] ATTEMPT 2/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 22:14:54] ATTEMPT 3/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 22:14:54] ATTEMPT 4/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 22:14:55] ATTEMPT 5/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 22:14:55] ATTEMPT 6/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 22:14:55] ATTEMPT 7/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 22:14:55] ATTEMPT 8/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 22:14:55] ATTEMPT 9/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 22:14:55] ATTEMPT 10/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 22:14:55] ATTEMPT 11/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 22:14:55] ATTEMPT 12/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 22:14:55] ATTEMPT 13/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 22:14:55] ATTEMPT 14/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 22:14:55] ATTEMPT 15/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 22:14:56] ATTEMPT 16/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 22:14:56] ATTEMPT 17/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 22:14:56] ATTEMPT 18/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 22:14:56] ATTEMPT 19/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 22:14:56] ATTEMPT 20/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 22:14:56] ATTEMPT 21/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 22:14:56] ATTEMPT 22/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 22:14:56] ATTEMPT 23/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 22:14:57] ATTEMPT 24/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 22:14:57] ATTEMPT 25/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 22:14:57] ATTEMPT 26/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 22:14:57] ATTEMPT 27/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 22:14:57] ATTEMPT 28/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 22:14:57] ATTEMPT 29/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 22:14:57] ATTEMPT 30/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 22:14:57] ATTEMPT 31/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 22:14:57] ATTEMPT 32/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 22:14:58] ATTEMPT 33/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 22:14:58] ATTEMPT 34/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 22:14:58] ATTEMPT 35/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 22:14:58] ATTEMPT 36/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 22:14:58] ATTEMPT 37/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 22:14:58] ATTEMPT 38/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 22:14:58] ATTEMPT 39/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 22:14:58] ATTEMPT 40/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 22:14:58] ATTEMPT 41/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 22:14:59] ATTEMPT 42/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 22:14:59] ATTEMPT 43/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 22:14:59] ATTEMPT 44/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 22:14:59] ATTEMPT 45/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 22:14:59] ATTEMPT 46/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 22:14:59] ATTEMPT 47/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 22:14:59] ATTEMPT 48/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 22:14:59] ATTEMPT 49/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 22:14:59] ATTEMPT 50/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 23:43:14] ATTEMPT 1/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 23:43:14] ATTEMPT 2/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 23:43:15] ATTEMPT 3/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 23:43:15] ATTEMPT 4/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 23:43:16] ATTEMPT 5/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 23:43:17] ATTEMPT 6/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 23:43:17] ATTEMPT 7/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 23:43:17] ATTEMPT 8/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 23:43:18] ATTEMPT 9/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 23:43:18] ATTEMPT 10/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 23:43:19] ATTEMPT 11/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 23:43:19] ATTEMPT 12/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 23:43:20] ATTEMPT 13/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 23:43:21] ATTEMPT 14/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 23:43:21] ATTEMPT 15/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 23:43:22] ATTEMPT 16/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 23:43:22] ATTEMPT 17/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 23:43:22] ATTEMPT 18/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 23:43:23] ATTEMPT 19/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 23:43:23] ATTEMPT 20/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 23:43:24] ATTEMPT 21/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 23:43:24] ATTEMPT 22/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 23:43:25] ATTEMPT 23/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 23:43:26] ATTEMPT 24/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 23:43:26] ATTEMPT 25/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 23:43:26] ATTEMPT 26/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 23:43:27] ATTEMPT 27/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 23:43:27] ATTEMPT 28/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 23:43:28] ATTEMPT 29/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 23:43:28] ATTEMPT 30/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 23:43:29] ATTEMPT 31/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 23:43:29] ATTEMPT 32/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 23:43:30] ATTEMPT 33/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 23:43:31] ATTEMPT 34/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 23:43:31] ATTEMPT 35/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 23:43:31] ATTEMPT 36/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 23:43:32] ATTEMPT 37/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 23:43:32] ATTEMPT 38/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 23:43:33] ATTEMPT 39/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 23:43:33] ATTEMPT 40/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 23:43:34] ATTEMPT 41/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 23:43:34] ATTEMPT 42/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 23:43:35] ATTEMPT 43/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 23:43:36] ATTEMPT 44/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 23:43:36] ATTEMPT 45/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 23:43:37] ATTEMPT 46/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 23:43:37] ATTEMPT 47/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 23:43:37] ATTEMPT 48/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 23:43:38] ATTEMPT 49/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 23:43:38] ATTEMPT 50/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 23:46:19] ATTEMPT 1/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 23:46:20] ATTEMPT 2/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 23:46:20] ATTEMPT 3/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 23:46:20] ATTEMPT 4/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 23:46:21] ATTEMPT 5/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 23:46:21] ATTEMPT 6/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 23:46:22] ATTEMPT 7/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 23:46:22] ATTEMPT 8/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 23:46:23] ATTEMPT 9/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 23:46:23] ATTEMPT 10/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 23:46:24] ATTEMPT 11/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 23:46:24] ATTEMPT 12/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 23:46:25] ATTEMPT 13/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 23:46:25] ATTEMPT 14/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 23:46:26] ATTEMPT 15/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 23:46:26] ATTEMPT 16/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 23:46:27] ATTEMPT 17/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 23:46:27] ATTEMPT 18/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 23:46:28] ATTEMPT 19/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 23:46:28] ATTEMPT 20/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 23:46:29] ATTEMPT 21/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 23:46:29] ATTEMPT 22/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 23:46:29] ATTEMPT 23/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 23:46:30] ATTEMPT 24/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 23:46:30] ATTEMPT 25/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 23:46:31] ATTEMPT 26/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 23:46:31] ATTEMPT 27/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 23:46:32] ATTEMPT 28/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 23:46:33] ATTEMPT 29/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 23:46:33] ATTEMPT 30/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 23:46:34] ATTEMPT 31/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 23:46:34] ATTEMPT 32/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 23:46:35] ATTEMPT 33/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 23:46:35] ATTEMPT 34/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 23:46:36] ATTEMPT 35/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 23:46:36] ATTEMPT 36/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 23:46:37] ATTEMPT 37/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 23:46:37] ATTEMPT 38/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 23:46:38] ATTEMPT 39/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 23:46:38] ATTEMPT 40/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 23:46:39] ATTEMPT 41/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 23:46:39] ATTEMPT 42/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 23:46:40] ATTEMPT 43/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 23:46:40] ATTEMPT 44/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 23:46:41] ATTEMPT 45/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 23:46:41] ATTEMPT 46/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 23:46:42] ATTEMPT 47/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 23:46:42] ATTEMPT 48/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 23:46:43] ATTEMPT 49/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 23:46:43] ATTEMPT 50/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py)
+
+
+=== [2025-12-13 23:53:01] ATTEMPT 1/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py", line 3, in <module>
+    from .routers import crm
+ImportError: cannot import name 'crm' from 'backend.routers' (unknown location)
+
+
+=== [2025-12-13 23:53:06] ATTEMPT 2/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py", line 9, in <module>
+    app.include_router(crm.router, prefix="/crm")
+AttributeError: 'APIRouter' object has no attribute 'router'
+
+
+=== [2025-12-13 23:53:15] ATTEMPT 3/50 ===
+STDOUT:
+Startup Success
+
+STDERR:
+
+
+=== [2025-12-14 00:22:33] ATTEMPT 1/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "C:\Users\obolo\TheFactory\workspaces\SpaceX_ERP\backend\main.py", line 3, in <module>
+    from .routers import supply_chain as supply_chain_router
+ImportError: cannot import name 'supply_chain' from 'backend.routers' (unknown location)
+
+
+=== [2025-12-14 00:23:12] ATTEMPT 2/50 ===
+STDOUT:
+Startup Success
+
+STDERR:
+

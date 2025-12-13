@@ -1,1 +1,3 @@
-always run architect first followed by engineer.
+1. **Strict Process:** Always run Architect first, followed by Engineer.
+2. **Functional Blueprinting:** For ANY custom logic (non-CRUD), the Architect MUST define an explicit item in `api_endpoints` with step-by-step `call_flow` instructions.
+3. **Single Source of Truth:** The `blueprint.json` determines all routes and logic. The Engineer must not hallucinate endpoints not present in the Blueprint.

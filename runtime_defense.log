@@ -1,0 +1,24 @@
+
+=== [2025-12-13 23:53:17] ATTEMPT 1/20 ===
+INFO:     Started server process [19160]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8001 (Press CTRL+C to quit)
+INFO:     127.0.0.1:51004 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51005 - "GET /crm/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51006 - "GET /crm/1 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51007 - "GET /crm/contacts/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51008 - "GET /crm/contacts/1 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51009 - "GET /crm/1/convert HTTP/1.1" 405 Method Not Allowed
+
+=== [2025-12-14 00:23:14] ATTEMPT 1/20 ===
+INFO:     Started server process [17312]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8001 (Press CTRL+C to quit)
+INFO:     127.0.0.1:51580 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51581 - "GET /api/supply-chain/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51582 - "GET /api/supply-chain/1 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51583 - "GET /api/supply-chain/suppliers HTTP/1.1" 422 Unprocessable Entity
+INFO:     127.0.0.1:51584 - "GET /api/supply-chain/suppliers/1 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51585 - "GET /api/supply-chain/1/reorder-calculation HTTP/1.1" 404 Not Found
