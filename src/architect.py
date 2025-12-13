@@ -58,7 +58,22 @@ def run_architect(user_request: str):
     
     try:
         new_blueprint = json.loads(clean_json)
-        # TODO: Validate against schema here
+        
+        # VALIDATION
+        try:
+            from jsonschema import validate, ValidationError
+            schema = json.loads(schema_text)
+            validate(instance=new_blueprint, schema=schema)
+            print("[+] Blueprint validated against schema successfully.")
+        except ImportError:
+            print("[!] jsonschema library not found. Skipping strict validation.")
+        except ValidationError as e:
+            print(f"[-] Blueprint Verification Failed: {e.message}")
+            return None
+        except json.JSONDecodeError as e:
+            print(f"[-] Schema file is invalid JSON: {e}")
+            return None
+
         save_blueprint(new_blueprint)
         print("[+] Blueprint updated successfully!")
         return new_blueprint

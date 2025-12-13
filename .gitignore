@@ -1,3 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
 venv/
+.venv/
+env/
+
+# Environment Variables
 .env
-.env.example
+.env.*
+!.env.example
+
+# Database
+*.db
+*.sqlite3
+*.sqlite
+*.sqlite3-journal
+
+# Logs
+*.log
+error_log.txt
+runtime_error_log.txt
+runtime_server.log
+logs/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

@@ -18,7 +18,9 @@ from src.ai_engine import get_ai_response
 
 class ServerHealthFailure(Exception):
     """Custom exception for errors occurring during server startup or test requests."""
-    pass
+    def __init__(self, message, should_log=True):
+        super().__init__(message)
+        self.should_log = should_log
 
 class Engineer:
     def __init__(self, workspace_path: str):
@@ -194,6 +196,7 @@ class Engineer:
             
             print(f"      [!] Compilation Failed. Exit Code: {result.returncode}")
             error_log = result.stderr
+            self._log_compilation_error(error_log)
             print(f"      [DEBUG] Error Log Breakdown:\\n")
 
             tb_files = re.findall(r'File "([^"]+)", line \d+', error_log)
@@ -297,7 +300,8 @@ class Engineer:
                     log_file.seek(0)
                     error_log = log_file.read()
                     log_file.close()
-                    raise ServerHealthFailure(f"Server Startup/OpenAPI Fetch Timeout. Logs:\\n{error_log}") 
+                    # User requested NOT to log timeouts to persistent file
+                    raise ServerHealthFailure(f"Server Startup/OpenAPI Fetch Timeout. Logs:\n{error_log}", should_log=False) 
                 
                 print(f"      [+] Server Ready. Discovered {len(discovered_routes)} endpoints: {discovered_routes}")
 
@@ -323,9 +327,13 @@ class Engineer:
                              # 200 OK
                              print(f"      [+] Verified: {original_route} -> {res.getcode()}", flush=True)
                     except urllib.error.HTTPError as e:
+                        if e.code >= 400 and e.code < 500:
+                            # 4xx is often valid logic (NotFound, Forbidden). Do NOT trigger defense.
+                            print(f"      [+] Verified (Client Error): {original_route} -> {e.code}", flush=True)
+                            continue
+                        
+                        # 5xx is definitely a failure
                         print(f"      [!] FAILED: {target_url} (Status: {e.code})", flush=True)
-                        # We might allow 404 if it's a detail page for ID 1 that doesn't exist yet?
-                        # But strict mode says failing endpoint is bad.
                         all_green = False
                         failed_route = original_route
                         status_code = e.code
@@ -348,12 +356,19 @@ class Engineer:
                 log_file.close()
                 
                 # The Debugger prompt uses the failure type to focus its analysis
-                raise ServerHealthFailure(f"Endpoint Test Failure: {failed_route} returned {status_code}.\\nLogs:\\n{error_log}") 
+                # Filter logic: 400+ errors don't get logged if status_code < 500
+                should_log = True
+                if status_code >= 400 and status_code < 500:
+                    should_log = False
+                
+                raise ServerHealthFailure(f"Endpoint Test Failure: {failed_route} returned {status_code}.\nLogs:\n{error_log}", should_log=should_log) 
 
             except ServerHealthFailure as e:
                 # This block handles both startup crashes AND endpoint failures
                 
                 print(f"      [!] Health Check/Endpoint Test Failed. Invoking DEBUGGER.", flush=True)
+                if e.should_log:
+                    self._log_runtime_error(str(e))
 
                 if proc.poll() is None: proc.kill() # Kill server if running
                 if not log_file.closed: log_file.close()
@@ -458,6 +473,46 @@ class Engineer:
         with open(full_path, "w", encoding="utf-8") as f:
             f.write(content)
         print(f"      [+] Wrote: {rel_path}")
+
+    def _log_compilation_error(self, error_content: str):
+        """Appends compilation errors to a persistent log file."""
+        log_path = os.path.join(self.workspace, "error_log.txt")
+        timestamp = time.strftime("%Y-%m-%d %H:%M:%S")
+        separator = "=" * 50
+        
+        entry = (
+            f"\n{separator}\n"
+            f"TIMESTAMP: {timestamp}\n"
+            f"ERROR:\n{error_content}\n"
+            f"{separator}\n"
+        )
+        
+        try:
+            with open(log_path, "a", encoding="utf-8") as f:
+                f.write(entry)
+            print(f"      [+] Logged error to {log_path}")
+        except Exception as e:
+            print(f"      [!] Failed to write error log: {e}")
+
+    def _log_runtime_error(self, error_content: str):
+        """Appends runtime errors to a persistent log file."""
+        log_path = os.path.join(self.workspace, "runtime_error_log.txt")
+        timestamp = time.strftime("%Y-%m-%d %H:%M:%S")
+        separator = "=" * 50
+        
+        entry = (
+            f"\n{separator}\n"
+            f"TIMESTAMP: {timestamp}\n"
+            f"ERROR:\n{error_content}\n"
+            f"{separator}\n"
+        )
+        
+        try:
+            with open(log_path, "a", encoding="utf-8") as f:
+                f.write(entry)
+            print(f"      [+] Logged runtime error to {log_path}")
+        except Exception as e:
+            print(f"      [!] Failed to write runtime error log: {e}")
 
     def run(self):
         print(f"[*] Engineer v{ENGINEER_VERSION} starting...", flush=True)

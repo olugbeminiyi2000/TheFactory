@@ -6,8 +6,10 @@ from huggingface_hub import InferenceClient
 # Load environment variables
 load_dotenv()
 
+# Use HF_API_TOKEN as expected by the rest of the app, even if user snippet said HF_TOKEN
 HF_TOKEN = os.getenv("HF_API_TOKEN")
-MODEL_ID = os.getenv("HF_MODEL_ID", "mistralai/Devstral-2-123B-Instruct-2512")
+# Update default model to the requested Qwen3 Coder
+MODEL_ID = os.getenv("HF_MODEL_ID", "Qwen/Qwen3-Coder-480B-A35B-Instruct:novita")
 
 if not HF_TOKEN:
     print("WARNING: HF_API_TOKEN not found in .env file. AI features will fail.")
@@ -15,16 +17,15 @@ if not HF_TOKEN:
 def get_ai_response(system_prompt: str, user_prompt: str, temperature: float = 0.1) -> str:
     """
     Sends a chat prompt to the Hugging Face Inference API.
-    Uses the modern 'chat_completion' method (Messages API) compatible with Qwen/Llama3.
+    Uses the OpenAI-compatible client.chat.completions.create syntax.
     """
-    # Check if a custom URL is provided (e.g. for vLLM or valid external provider)
     custom_url = os.getenv("HF_API_URL")
+    
+    # Initialize client with api_key as requested
     if custom_url:
-        # For vLLM/OpenAI compat, we often point to the base URL
-        client = InferenceClient(base_url=custom_url, token=HF_TOKEN, model=MODEL_ID)
+        client = InferenceClient(base_url=custom_url, api_key=HF_TOKEN)
     else:
-        # Default HF Inference API
-        client = InferenceClient(token=HF_TOKEN, model=MODEL_ID)
+        client = InferenceClient(api_key=HF_TOKEN)
     
     messages = [
         {"role": "system", "content": system_prompt},
@@ -33,15 +34,19 @@ def get_ai_response(system_prompt: str, user_prompt: str, temperature: float = 0
 
     try:
         print(f"--> Sending request to {MODEL_ID} (Chat API)...")
-        response = client.chat_completion(
-            messages,
-            max_tokens=5000,
+        # Use the requested syntax
+        completion = client.chat.completions.create(
+            model=MODEL_ID,
+            messages=messages,
             temperature=temperature,
+            max_tokens=6000, # Increased specifically for large coding tasks
             stream=False
         )
-        # The response object structure depends on the client version/API return
-        # Typically it mimics OpenAI: response.choices[0].message.content
-        return response.choices[0].message.content
+        
+        # Access response as shown in snippet (adjusted to return content string)
+        # User snippet: print(completion.choices[0].message) -> This implies message object
+        # We need to return str
+        return completion.choices[0].message.content
     except Exception as e:
         print(f"Error calling AI API: {e}")
         return ""
@@ -49,5 +54,5 @@ def get_ai_response(system_prompt: str, user_prompt: str, temperature: float = 0
 if __name__ == "__main__":
     # Simple test
     print("Testing AI Connection...")
-    res = get_ai_response("You are a helpful assistant.", "Say 'Hello Factory' if you can hear me.")
+    res = get_ai_response("You are a helpful assistant.", "What is the capital of France?")
     print(f"Response: {res}")

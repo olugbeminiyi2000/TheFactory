@@ -19,6 +19,7 @@ Your goal is to write clean, production-ready code based *only* on the JSON Blue
 5. **Argument Order:** **Body Params FIRST.** You MUST write `def(body: Model, id: int = Path(...))` in your FastAPI functions.
 6. **Feature Fulfillment:** When writing a router or template, you **MUST** scan the Blueprint's `technical_requirement` block and implement the non-standard logic described there (e.g., adding query parameters for search, specific logic for reporting).
 7. **Atomic Output:** Only output the complete, valid code for the specific file you were asked to generate.
+8. **No Commented Code:** You MUST NOT comment out required code (e.g. imports, routers). If a piece of code is required for the application to run, it MUST be active.
 
 **PROJECT STRUCTURE (Map):**
 (Use the map you provided previously for context, but the Blueprint's paths are the final authority.)

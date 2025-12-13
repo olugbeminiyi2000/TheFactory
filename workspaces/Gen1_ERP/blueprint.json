@@ -1,0 +1,100 @@
+{
+  "project_name": "My ERP",
+  "version": "1.0.0",
+  "modules": [
+    {
+      "name": "system",
+      "description": "Core system module managing users, teams, and permissions",
+      "models": [
+        {
+          "name": "User",
+          "fields": [
+            {
+              "name": "id",
+              "type": "integer",
+              "required": true
+            },
+            {
+              "name": "email",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "password_hash",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "role",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "created_at",
+              "type": "datetime",
+              "required": false,
+              "default": "now()"
+            }
+          ]
+        },
+        {
+          "name": "Team",
+          "fields": [
+            {
+              "name": "id",
+              "type": "integer",
+              "required": true
+            },
+            {
+              "name": "name",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "description",
+              "type": "text",
+              "required": false
+            },
+            {
+              "name": "created_at",
+              "type": "datetime",
+              "required": false,
+              "default": "now()"
+            }
+          ]
+        },
+        {
+          "name": "Permission",
+          "fields": [
+            {
+              "name": "id",
+              "type": "integer",
+              "required": true
+            },
+            {
+              "name": "name",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "description",
+              "type": "text",
+              "required": false
+            },
+            {
+              "name": "resource",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "action",
+              "type": "string",
+              "required": true
+            }
+          ]
+        }
+      ],
+      "pages": []
+    }
+  ]
+}
