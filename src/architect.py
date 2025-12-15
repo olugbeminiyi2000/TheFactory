@@ -4,6 +4,10 @@ import sys
 from typing import Dict, Any
 from src.ai_engine import get_ai_response
 
+# Force UTF-8 for Windows Console
+sys.stdout.reconfigure(encoding='utf-8')
+sys.stderr.reconfigure(encoding='utf-8')
+
 # Paths
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TARGET_WORKSPACE = os.environ.get("TARGET_WORKSPACE")

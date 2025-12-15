@@ -1443,3 +1443,1716 @@ Startup Success
 
 STDERR:
 
+
+=== [2025-12-14 23:49:06] ATTEMPT 1/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-14 23:49:07] ATTEMPT 2/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-14 23:49:08] ATTEMPT 3/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-14 23:49:09] ATTEMPT 4/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-14 23:49:09] ATTEMPT 5/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-14 23:49:10] ATTEMPT 6/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-14 23:49:11] ATTEMPT 7/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-14 23:49:12] ATTEMPT 8/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-14 23:49:13] ATTEMPT 9/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-14 23:49:14] ATTEMPT 10/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-14 23:49:15] ATTEMPT 11/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-14 23:49:16] ATTEMPT 12/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-14 23:49:16] ATTEMPT 13/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-14 23:49:17] ATTEMPT 14/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-14 23:49:17] ATTEMPT 15/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-14 23:49:18] ATTEMPT 16/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-14 23:49:19] ATTEMPT 17/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-14 23:49:20] ATTEMPT 18/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-14 23:49:21] ATTEMPT 19/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-14 23:49:22] ATTEMPT 20/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-14 23:49:22] ATTEMPT 21/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-14 23:49:23] ATTEMPT 22/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-14 23:49:23] ATTEMPT 23/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-14 23:49:24] ATTEMPT 24/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-14 23:49:25] ATTEMPT 25/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-14 23:49:25] ATTEMPT 26/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-14 23:49:26] ATTEMPT 27/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-14 23:49:26] ATTEMPT 28/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-14 23:49:26] ATTEMPT 29/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-14 23:49:27] ATTEMPT 30/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-14 23:49:27] ATTEMPT 31/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-14 23:49:28] ATTEMPT 32/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-14 23:49:28] ATTEMPT 33/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-14 23:49:29] ATTEMPT 34/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-14 23:49:29] ATTEMPT 35/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-14 23:49:30] ATTEMPT 36/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-14 23:49:30] ATTEMPT 37/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-14 23:49:31] ATTEMPT 38/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-14 23:49:32] ATTEMPT 39/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-14 23:49:33] ATTEMPT 40/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-14 23:49:34] ATTEMPT 41/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-14 23:49:34] ATTEMPT 42/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-14 23:49:35] ATTEMPT 43/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-14 23:49:35] ATTEMPT 44/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-14 23:49:36] ATTEMPT 45/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-14 23:49:36] ATTEMPT 46/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-14 23:49:37] ATTEMPT 47/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-14 23:49:38] ATTEMPT 48/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-14 23:49:39] ATTEMPT 49/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-14 23:49:39] ATTEMPT 50/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-15 00:49:22] ATTEMPT 1/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-15 00:49:23] ATTEMPT 2/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-15 00:49:24] ATTEMPT 3/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-15 00:49:25] ATTEMPT 4/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-15 00:49:26] ATTEMPT 5/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-15 00:49:28] ATTEMPT 6/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-15 00:49:29] ATTEMPT 7/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-15 00:49:31] ATTEMPT 8/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-15 00:49:32] ATTEMPT 9/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-15 00:49:33] ATTEMPT 10/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-15 00:49:34] ATTEMPT 11/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-15 00:49:35] ATTEMPT 12/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-15 00:49:37] ATTEMPT 13/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-15 00:49:38] ATTEMPT 14/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-15 00:49:39] ATTEMPT 15/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-15 00:49:40] ATTEMPT 16/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-15 00:49:41] ATTEMPT 17/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-15 00:49:42] ATTEMPT 18/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-15 00:49:42] ATTEMPT 19/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-15 00:49:43] ATTEMPT 20/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-15 00:49:43] ATTEMPT 21/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-15 00:49:44] ATTEMPT 22/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-15 00:49:44] ATTEMPT 23/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-15 00:49:45] ATTEMPT 24/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-15 00:49:46] ATTEMPT 25/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-15 00:49:46] ATTEMPT 26/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-15 00:49:48] ATTEMPT 27/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-15 00:49:48] ATTEMPT 28/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-15 00:49:49] ATTEMPT 29/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-15 00:49:50] ATTEMPT 30/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-15 00:49:50] ATTEMPT 31/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-15 00:49:52] ATTEMPT 32/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-15 00:49:53] ATTEMPT 33/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-15 00:49:53] ATTEMPT 34/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-15 00:49:54] ATTEMPT 35/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-15 00:49:55] ATTEMPT 36/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-15 00:49:56] ATTEMPT 37/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-15 00:49:57] ATTEMPT 38/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-15 00:49:58] ATTEMPT 39/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-15 00:49:58] ATTEMPT 40/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-15 00:49:59] ATTEMPT 41/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-15 00:50:00] ATTEMPT 42/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-15 00:50:01] ATTEMPT 43/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-15 00:50:02] ATTEMPT 44/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-15 00:50:03] ATTEMPT 45/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-15 00:50:03] ATTEMPT 46/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-15 00:50:04] ATTEMPT 47/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-15 00:50:05] ATTEMPT 48/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-15 00:50:06] ATTEMPT 49/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-15 00:50:06] ATTEMPT 50/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-15 01:32:17] ATTEMPT 1/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py", line 3, in <module>
+    from .routers import procurement_srm
+ImportError: cannot import name 'procurement_srm' from 'backend.routers' (unknown location)
+
+
+=== [2025-12-15 01:32:27] ATTEMPT 2/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py", line 3, in <module>
+    from .routers import procurement_srm
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\routers\__init__.py", line 1, in <module>
+    from .procurement_srm_router import router as procurement_srm_router
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\routers\procurement_srm_router.py", line 4, in <module>
+    from ..database import get_db
+ImportError: cannot import name 'get_db' from 'backend.database' (C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\database.py)
+
+
+=== [2025-12-15 01:32:33] ATTEMPT 3/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py", line 3, in <module>
+    from .routers import procurement_srm
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\routers\__init__.py", line 1, in <module>
+    from .procurement_srm_router import router as procurement_srm_router
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\routers\procurement_srm_router.py", line 5, in <module>
+    from ..models import Supplier, PurchaseOrder, RFQ, QualityCheck, ProductionSchedule, Invoice
+ImportError: cannot import name 'Supplier' from 'backend.models' (unknown location)
+
+
+=== [2025-12-15 01:33:32] ATTEMPT 4/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py", line 3, in <module>
+    from .routers import procurement_srm
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\routers\__init__.py", line 1, in <module>
+    from .procurement_srm_router import router as procurement_srm_router
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\routers\procurement_srm_router.py", line 6, in <module>
+    from ..schemas.procurement_srm_schemas import (
+ModuleNotFoundError: No module named 'backend.schemas.procurement_srm_schemas'
+
+
+=== [2025-12-15 01:33:36] ATTEMPT 5/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py", line 3, in <module>
+    from .routers import procurement_srm
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\routers\__init__.py", line 1, in <module>
+    from .procurement_srm_router import router as procurement_srm_router
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\routers\procurement_srm_router.py", line 6, in <module>
+    from ..schemas.procurement_srm_schemas import (
+ModuleNotFoundError: No module named 'backend.schemas.procurement_srm_schemas'
+
+
+=== [2025-12-15 01:33:39] ATTEMPT 6/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py", line 3, in <module>
+    from .routers import procurement_srm
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\routers\__init__.py", line 1, in <module>
+    from .procurement_srm_router import router as procurement_srm_router
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\routers\procurement_srm_router.py", line 6, in <module>
+    from ..schemas.procurement_srm_schemas import (
+ModuleNotFoundError: No module named 'backend.schemas.procurement_srm_schemas'
+
+
+=== [2025-12-15 01:33:41] ATTEMPT 7/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py", line 3, in <module>
+    from .routers import procurement_srm
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\routers\__init__.py", line 1, in <module>
+    from .procurement_srm_router import router as procurement_srm_router
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\routers\procurement_srm_router.py", line 6, in <module>
+    from ..schemas.procurement_srm_schemas import (
+ModuleNotFoundError: No module named 'backend.schemas.procurement_srm_schemas'
+
+
+=== [2025-12-15 01:33:42] ATTEMPT 8/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py", line 3, in <module>
+    from .routers import procurement_srm
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\routers\__init__.py", line 1, in <module>
+    from .procurement_srm_router import router as procurement_srm_router
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\routers\procurement_srm_router.py", line 6, in <module>
+    from ..schemas.procurement_srm_schemas import (
+ModuleNotFoundError: No module named 'backend.schemas.procurement_srm_schemas'
+
+
+=== [2025-12-15 01:33:44] ATTEMPT 9/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py", line 3, in <module>
+    from .routers import procurement_srm
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\routers\__init__.py", line 1, in <module>
+    from .procurement_srm_router import router as procurement_srm_router
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\routers\procurement_srm_router.py", line 6, in <module>
+    from ..schemas.procurement_srm_schemas import (
+ModuleNotFoundError: No module named 'backend.schemas.procurement_srm_schemas'
+
+
+=== [2025-12-15 01:33:46] ATTEMPT 10/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py", line 3, in <module>
+    from .routers import procurement_srm
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\routers\__init__.py", line 1, in <module>
+    from .procurement_srm_router import router as procurement_srm_router
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\routers\procurement_srm_router.py", line 6, in <module>
+    from ..schemas.procurement_srm_schemas import (
+ModuleNotFoundError: No module named 'backend.schemas.procurement_srm_schemas'
+
+
+=== [2025-12-15 01:33:49] ATTEMPT 11/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py", line 3, in <module>
+    from .routers import procurement_srm
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\routers\__init__.py", line 1, in <module>
+    from .procurement_srm_router import router as procurement_srm_router
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\routers\procurement_srm_router.py", line 6, in <module>
+    from ..schemas.procurement_srm_schemas import (
+ModuleNotFoundError: No module named 'backend.schemas.procurement_srm_schemas'
+
+
+=== [2025-12-15 01:33:51] ATTEMPT 12/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py", line 3, in <module>
+    from .routers import procurement_srm
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\routers\__init__.py", line 1, in <module>
+    from .procurement_srm_router import router as procurement_srm_router
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\routers\procurement_srm_router.py", line 6, in <module>
+    from ..schemas.procurement_srm_schemas import (
+ModuleNotFoundError: No module named 'backend.schemas.procurement_srm_schemas'
+
+
+=== [2025-12-15 01:33:53] ATTEMPT 13/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py", line 3, in <module>
+    from .routers import procurement_srm
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\routers\__init__.py", line 1, in <module>
+    from .procurement_srm_router import router as procurement_srm_router
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\routers\procurement_srm_router.py", line 6, in <module>
+    from ..schemas.procurement_srm_schemas import (
+ModuleNotFoundError: No module named 'backend.schemas.procurement_srm_schemas'
+
+
+=== [2025-12-15 01:33:55] ATTEMPT 14/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py", line 3, in <module>
+    from .routers import procurement_srm
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\routers\__init__.py", line 1, in <module>
+    from .procurement_srm_router import router as procurement_srm_router
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\routers\procurement_srm_router.py", line 6, in <module>
+    from ..schemas.procurement_srm_schemas import (
+ModuleNotFoundError: No module named 'backend.schemas.procurement_srm_schemas'
+
+
+=== [2025-12-15 01:33:57] ATTEMPT 15/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py", line 3, in <module>
+    from .routers import procurement_srm
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\routers\__init__.py", line 1, in <module>
+    from .procurement_srm_router import router as procurement_srm_router
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\routers\procurement_srm_router.py", line 6, in <module>
+    from ..schemas.procurement_srm_schemas import (
+ModuleNotFoundError: No module named 'backend.schemas.procurement_srm_schemas'
+
+
+=== [2025-12-15 01:33:59] ATTEMPT 16/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py", line 3, in <module>
+    from .routers import procurement_srm
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\routers\__init__.py", line 1, in <module>
+    from .procurement_srm_router import router as procurement_srm_router
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\routers\procurement_srm_router.py", line 6, in <module>
+    from ..schemas.procurement_srm_schemas import (
+ModuleNotFoundError: No module named 'backend.schemas.procurement_srm_schemas'
+
+
+=== [2025-12-15 01:34:00] ATTEMPT 17/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py", line 3, in <module>
+    from .routers import procurement_srm
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\routers\__init__.py", line 1, in <module>
+    from .procurement_srm_router import router as procurement_srm_router
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\routers\procurement_srm_router.py", line 6, in <module>
+    from ..schemas.procurement_srm_schemas import (
+ModuleNotFoundError: No module named 'backend.schemas.procurement_srm_schemas'
+
+
+=== [2025-12-15 01:34:02] ATTEMPT 18/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py", line 3, in <module>
+    from .routers import procurement_srm
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\routers\__init__.py", line 1, in <module>
+    from .procurement_srm_router import router as procurement_srm_router
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\routers\procurement_srm_router.py", line 6, in <module>
+    from ..schemas.procurement_srm_schemas import (
+ModuleNotFoundError: No module named 'backend.schemas.procurement_srm_schemas'
+
+
+=== [2025-12-15 01:34:03] ATTEMPT 19/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py", line 3, in <module>
+    from .routers import procurement_srm
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\routers\__init__.py", line 1, in <module>
+    from .procurement_srm_router import router as procurement_srm_router
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\routers\procurement_srm_router.py", line 6, in <module>
+    from ..schemas.procurement_srm_schemas import (
+ModuleNotFoundError: No module named 'backend.schemas.procurement_srm_schemas'
+
+
+=== [2025-12-15 01:34:05] ATTEMPT 20/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py", line 3, in <module>
+    from .routers import procurement_srm
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\routers\__init__.py", line 1, in <module>
+    from .procurement_srm_router import router as procurement_srm_router
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\routers\procurement_srm_router.py", line 6, in <module>
+    from ..schemas.procurement_srm_schemas import (
+ModuleNotFoundError: No module named 'backend.schemas.procurement_srm_schemas'
+
+
+=== [2025-12-15 01:34:07] ATTEMPT 21/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py", line 3, in <module>
+    from .routers import procurement_srm
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\routers\__init__.py", line 1, in <module>
+    from .procurement_srm_router import router as procurement_srm_router
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\routers\procurement_srm_router.py", line 6, in <module>
+    from ..schemas.procurement_srm_schemas import (
+ModuleNotFoundError: No module named 'backend.schemas.procurement_srm_schemas'
+
+
+=== [2025-12-15 01:34:09] ATTEMPT 22/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py", line 3, in <module>
+    from .routers import procurement_srm
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\routers\__init__.py", line 1, in <module>
+    from .procurement_srm_router import router as procurement_srm_router
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\routers\procurement_srm_router.py", line 6, in <module>
+    from ..schemas.procurement_srm_schemas import (
+ModuleNotFoundError: No module named 'backend.schemas.procurement_srm_schemas'
+
+
+=== [2025-12-15 01:34:10] ATTEMPT 23/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py", line 3, in <module>
+    from .routers import procurement_srm
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\routers\__init__.py", line 1, in <module>
+    from .procurement_srm_router import router as procurement_srm_router
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\routers\procurement_srm_router.py", line 6, in <module>
+    from ..schemas.procurement_srm_schemas import (
+ModuleNotFoundError: No module named 'backend.schemas.procurement_srm_schemas'
+
+
+=== [2025-12-15 01:34:12] ATTEMPT 24/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py", line 3, in <module>
+    from .routers import procurement_srm
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\routers\__init__.py", line 1, in <module>
+    from .procurement_srm_router import router as procurement_srm_router
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\routers\procurement_srm_router.py", line 6, in <module>
+    from ..schemas.procurement_srm_schemas import (
+ModuleNotFoundError: No module named 'backend.schemas.procurement_srm_schemas'
+
+
+=== [2025-12-15 01:34:14] ATTEMPT 25/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py", line 3, in <module>
+    from .routers import procurement_srm
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\routers\__init__.py", line 1, in <module>
+    from .procurement_srm_router import router as procurement_srm_router
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\routers\procurement_srm_router.py", line 6, in <module>
+    from ..schemas.procurement_srm_schemas import (
+ModuleNotFoundError: No module named 'backend.schemas.procurement_srm_schemas'
+
+
+=== [2025-12-15 01:34:15] ATTEMPT 26/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py", line 3, in <module>
+    from .routers import procurement_srm
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\routers\__init__.py", line 1, in <module>
+    from .procurement_srm_router import router as procurement_srm_router
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\routers\procurement_srm_router.py", line 6, in <module>
+    from ..schemas.procurement_srm_schemas import (
+ModuleNotFoundError: No module named 'backend.schemas.procurement_srm_schemas'
+
+
+=== [2025-12-15 01:34:17] ATTEMPT 27/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py", line 3, in <module>
+    from .routers import procurement_srm
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\routers\__init__.py", line 1, in <module>
+    from .procurement_srm_router import router as procurement_srm_router
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\routers\procurement_srm_router.py", line 6, in <module>
+    from ..schemas.procurement_srm_schemas import (
+ModuleNotFoundError: No module named 'backend.schemas.procurement_srm_schemas'
+
+
+=== [2025-12-15 01:34:19] ATTEMPT 28/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py", line 3, in <module>
+    from .routers import procurement_srm
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\routers\__init__.py", line 1, in <module>
+    from .procurement_srm_router import router as procurement_srm_router
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\routers\procurement_srm_router.py", line 6, in <module>
+    from ..schemas.procurement_srm_schemas import (
+ModuleNotFoundError: No module named 'backend.schemas.procurement_srm_schemas'
+
+
+=== [2025-12-15 01:34:20] ATTEMPT 29/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py", line 3, in <module>
+    from .routers import procurement_srm
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\routers\__init__.py", line 1, in <module>
+    from .procurement_srm_router import router as procurement_srm_router
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\routers\procurement_srm_router.py", line 6, in <module>
+    from ..schemas.procurement_srm_schemas import (
+ModuleNotFoundError: No module named 'backend.schemas.procurement_srm_schemas'
+
+
+=== [2025-12-15 01:34:22] ATTEMPT 30/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py", line 3, in <module>
+    from .routers import procurement_srm
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\routers\__init__.py", line 1, in <module>
+    from .procurement_srm_router import router as procurement_srm_router
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\routers\procurement_srm_router.py", line 6, in <module>
+    from ..schemas.procurement_srm_schemas import (
+ModuleNotFoundError: No module named 'backend.schemas.procurement_srm_schemas'
+
+
+=== [2025-12-15 01:34:23] ATTEMPT 31/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py", line 3, in <module>
+    from .routers import procurement_srm
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\routers\__init__.py", line 1, in <module>
+    from .procurement_srm_router import router as procurement_srm_router
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\routers\procurement_srm_router.py", line 6, in <module>
+    from ..schemas.procurement_srm_schemas import (
+ModuleNotFoundError: No module named 'backend.schemas.procurement_srm_schemas'
+
+
+=== [2025-12-15 01:34:25] ATTEMPT 32/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py", line 3, in <module>
+    from .routers import procurement_srm
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\routers\__init__.py", line 1, in <module>
+    from .procurement_srm_router import router as procurement_srm_router
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\routers\procurement_srm_router.py", line 6, in <module>
+    from ..schemas.procurement_srm_schemas import (
+ModuleNotFoundError: No module named 'backend.schemas.procurement_srm_schemas'
+
+
+=== [2025-12-15 01:34:26] ATTEMPT 33/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py", line 3, in <module>
+    from .routers import procurement_srm
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\routers\__init__.py", line 1, in <module>
+    from .procurement_srm_router import router as procurement_srm_router
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\routers\procurement_srm_router.py", line 6, in <module>
+    from ..schemas.procurement_srm_schemas import (
+ModuleNotFoundError: No module named 'backend.schemas.procurement_srm_schemas'
+
+
+=== [2025-12-15 01:34:28] ATTEMPT 34/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py", line 3, in <module>
+    from .routers import procurement_srm
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\routers\__init__.py", line 1, in <module>
+    from .procurement_srm_router import router as procurement_srm_router
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\routers\procurement_srm_router.py", line 6, in <module>
+    from ..schemas.procurement_srm_schemas import (
+ModuleNotFoundError: No module named 'backend.schemas.procurement_srm_schemas'
+
+
+=== [2025-12-15 01:34:30] ATTEMPT 35/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py", line 3, in <module>
+    from .routers import procurement_srm
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\routers\__init__.py", line 1, in <module>
+    from .procurement_srm_router import router as procurement_srm_router
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\routers\procurement_srm_router.py", line 6, in <module>
+    from ..schemas.procurement_srm_schemas import (
+ModuleNotFoundError: No module named 'backend.schemas.procurement_srm_schemas'
+
+
+=== [2025-12-15 01:34:31] ATTEMPT 36/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py", line 3, in <module>
+    from .routers import procurement_srm
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\routers\__init__.py", line 1, in <module>
+    from .procurement_srm_router import router as procurement_srm_router
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\routers\procurement_srm_router.py", line 6, in <module>
+    from ..schemas.procurement_srm_schemas import (
+ModuleNotFoundError: No module named 'backend.schemas.procurement_srm_schemas'
+
+
+=== [2025-12-15 01:34:33] ATTEMPT 37/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py", line 3, in <module>
+    from .routers import procurement_srm
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\routers\__init__.py", line 1, in <module>
+    from .procurement_srm_router import router as procurement_srm_router
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\routers\procurement_srm_router.py", line 6, in <module>
+    from ..schemas.procurement_srm_schemas import (
+ModuleNotFoundError: No module named 'backend.schemas.procurement_srm_schemas'
+
+
+=== [2025-12-15 01:34:34] ATTEMPT 38/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py", line 3, in <module>
+    from .routers import procurement_srm
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\routers\__init__.py", line 1, in <module>
+    from .procurement_srm_router import router as procurement_srm_router
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\routers\procurement_srm_router.py", line 6, in <module>
+    from ..schemas.procurement_srm_schemas import (
+ModuleNotFoundError: No module named 'backend.schemas.procurement_srm_schemas'
+
+
+=== [2025-12-15 01:34:36] ATTEMPT 39/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py", line 3, in <module>
+    from .routers import procurement_srm
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\routers\__init__.py", line 1, in <module>
+    from .procurement_srm_router import router as procurement_srm_router
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\routers\procurement_srm_router.py", line 6, in <module>
+    from ..schemas.procurement_srm_schemas import (
+ModuleNotFoundError: No module named 'backend.schemas.procurement_srm_schemas'
+
+
+=== [2025-12-15 01:34:37] ATTEMPT 40/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py", line 3, in <module>
+    from .routers import procurement_srm
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\routers\__init__.py", line 1, in <module>
+    from .procurement_srm_router import router as procurement_srm_router
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\routers\procurement_srm_router.py", line 6, in <module>
+    from ..schemas.procurement_srm_schemas import (
+ModuleNotFoundError: No module named 'backend.schemas.procurement_srm_schemas'
+
+
+=== [2025-12-15 01:34:39] ATTEMPT 41/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py", line 3, in <module>
+    from .routers import procurement_srm
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\routers\__init__.py", line 1, in <module>
+    from .procurement_srm_router import router as procurement_srm_router
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\routers\procurement_srm_router.py", line 6, in <module>
+    from ..schemas.procurement_srm_schemas import (
+ModuleNotFoundError: No module named 'backend.schemas.procurement_srm_schemas'
+
+
+=== [2025-12-15 01:34:41] ATTEMPT 42/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py", line 3, in <module>
+    from .routers import procurement_srm
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\routers\__init__.py", line 1, in <module>
+    from .procurement_srm_router import router as procurement_srm_router
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\routers\procurement_srm_router.py", line 6, in <module>
+    from ..schemas.procurement_srm_schemas import (
+ModuleNotFoundError: No module named 'backend.schemas.procurement_srm_schemas'
+
+
+=== [2025-12-15 01:34:42] ATTEMPT 43/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py", line 3, in <module>
+    from .routers import procurement_srm
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\routers\__init__.py", line 1, in <module>
+    from .procurement_srm_router import router as procurement_srm_router
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\routers\procurement_srm_router.py", line 6, in <module>
+    from ..schemas.procurement_srm_schemas import (
+ModuleNotFoundError: No module named 'backend.schemas.procurement_srm_schemas'
+
+
+=== [2025-12-15 01:34:44] ATTEMPT 44/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py", line 3, in <module>
+    from .routers import procurement_srm
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\routers\__init__.py", line 1, in <module>
+    from .procurement_srm_router import router as procurement_srm_router
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\routers\procurement_srm_router.py", line 6, in <module>
+    from ..schemas.procurement_srm_schemas import (
+ModuleNotFoundError: No module named 'backend.schemas.procurement_srm_schemas'
+
+
+=== [2025-12-15 01:34:46] ATTEMPT 45/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py", line 3, in <module>
+    from .routers import procurement_srm
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\routers\__init__.py", line 1, in <module>
+    from .procurement_srm_router import router as procurement_srm_router
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\routers\procurement_srm_router.py", line 6, in <module>
+    from ..schemas.procurement_srm_schemas import (
+ModuleNotFoundError: No module named 'backend.schemas.procurement_srm_schemas'
+
+
+=== [2025-12-15 01:34:47] ATTEMPT 46/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py", line 3, in <module>
+    from .routers import procurement_srm
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\routers\__init__.py", line 1, in <module>
+    from .procurement_srm_router import router as procurement_srm_router
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\routers\procurement_srm_router.py", line 6, in <module>
+    from ..schemas.procurement_srm_schemas import (
+ModuleNotFoundError: No module named 'backend.schemas.procurement_srm_schemas'
+
+
+=== [2025-12-15 01:34:48] ATTEMPT 47/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py", line 3, in <module>
+    from .routers import procurement_srm
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\routers\__init__.py", line 1, in <module>
+    from .procurement_srm_router import router as procurement_srm_router
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\routers\procurement_srm_router.py", line 6, in <module>
+    from ..schemas.procurement_srm_schemas import (
+ModuleNotFoundError: No module named 'backend.schemas.procurement_srm_schemas'
+
+
+=== [2025-12-15 01:34:50] ATTEMPT 48/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py", line 3, in <module>
+    from .routers import procurement_srm
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\routers\__init__.py", line 1, in <module>
+    from .procurement_srm_router import router as procurement_srm_router
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\routers\procurement_srm_router.py", line 6, in <module>
+    from ..schemas.procurement_srm_schemas import (
+ModuleNotFoundError: No module named 'backend.schemas.procurement_srm_schemas'
+
+
+=== [2025-12-15 01:34:51] ATTEMPT 49/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py", line 3, in <module>
+    from .routers import procurement_srm
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\routers\__init__.py", line 1, in <module>
+    from .procurement_srm_router import router as procurement_srm_router
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\routers\procurement_srm_router.py", line 6, in <module>
+    from ..schemas.procurement_srm_schemas import (
+ModuleNotFoundError: No module named 'backend.schemas.procurement_srm_schemas'
+
+
+=== [2025-12-15 01:34:53] ATTEMPT 50/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py", line 3, in <module>
+    from .routers import procurement_srm
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\routers\__init__.py", line 1, in <module>
+    from .procurement_srm_router import router as procurement_srm_router
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\routers\procurement_srm_router.py", line 6, in <module>
+    from ..schemas.procurement_srm_schemas import (
+ModuleNotFoundError: No module named 'backend.schemas.procurement_srm_schemas'
+
+
+=== [2025-12-15 02:08:26] ATTEMPT 1/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py", line 3, in <module>
+    from .routers import procurement_srm
+ImportError: cannot import name 'procurement_srm' from 'backend.routers' (unknown location)
+
+
+=== [2025-12-15 02:08:34] ATTEMPT 2/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py", line 3, in <module>
+    from .routers import procurement_srm
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\routers\procurement_srm.py", line 1, in <module>
+    from .procurement_srm_router import router
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\routers\procurement_srm_router.py", line 6, in <module>
+    from ..database import get_db
+ImportError: cannot import name 'get_db' from 'backend.database' (C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\database.py)
+
+
+=== [2025-12-15 02:08:41] ATTEMPT 3/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py", line 3, in <module>
+    from .routers import procurement_srm
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\routers\__init__.py", line 1, in <module>
+    from .procurement_srm import router as procurement_srm_router
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\routers\procurement_srm.py", line 1, in <module>
+    from .procurement_srm_router import router
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\routers\procurement_srm_router.py", line 7, in <module>
+    from ..models import Supplier as SupplierModel, Material as MaterialModel, PurchaseOrder as PurchaseOrderModel, QualityCheck as QualityCheckModel, Invoice as InvoiceModel
+ImportError: cannot import name 'Supplier' from 'backend.models' (unknown location)
+
+
+=== [2025-12-15 02:08:45] ATTEMPT 4/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\main.py", line 3, in <module>
+    from .routers import procurement_srm
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\routers\__init__.py", line 1, in <module>
+    from .procurement_srm import router as procurement_srm_router
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\routers\procurement_srm.py", line 1, in <module>
+    from .procurement_srm_router import router
+  File "C:\Users\obolo\TheFactory\workspaces\Nike_ERP\backend\routers\procurement_srm_router.py", line 8, in <module>
+    from ..schemas.procurement_srm_schemas import (
+ModuleNotFoundError: No module named 'backend.schemas.procurement_srm_schemas'
+
+
+=== [2025-12-15 02:09:03] ATTEMPT 5/50 ===
+STDOUT:
+Startup Success
+
+STDERR:
+

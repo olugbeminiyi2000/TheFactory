@@ -1,0 +1,616 @@
+{
+  "project_name": "My ERP",
+  "version": "1.0.0",
+  "modules": [
+    {
+      "name": "procurement_srm",
+      "description": "Procurement & Supplier Relationship Management module for managing contract factories, raw material suppliers, procurement workflows, and compliance in a global supply chain.",
+      "models": [
+        {
+          "name": "Supplier",
+          "fields": [
+            {
+              "name": "id",
+              "type": "integer",
+              "required": true
+            },
+            {
+              "name": "name",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "type",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "contact_info",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "certifications",
+              "type": "text",
+              "required": false
+            },
+            {
+              "name": "sustainability_rating",
+              "type": "float",
+              "required": false
+            },
+            {
+              "name": "audit_history",
+              "type": "text",
+              "required": false
+            },
+            {
+              "name": "created_at",
+              "type": "datetime",
+              "required": true
+            },
+            {
+              "name": "updated_at",
+              "type": "datetime",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "Material",
+          "fields": [
+            {
+              "name": "id",
+              "type": "integer",
+              "required": true
+            },
+            {
+              "name": "name",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "description",
+              "type": "text",
+              "required": false
+            },
+            {
+              "name": "supplier_id",
+              "type": "foreign_key",
+              "related_model": "Supplier",
+              "required": true
+            },
+            {
+              "name": "unit_cost",
+              "type": "float",
+              "required": true
+            },
+            {
+              "name": "lead_time_days",
+              "type": "integer",
+              "required": true
+            },
+            {
+              "name": "sustainability_score",
+              "type": "float",
+              "required": false
+            },
+            {
+              "name": "created_at",
+              "type": "datetime",
+              "required": true
+            },
+            {
+              "name": "updated_at",
+              "type": "datetime",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "PurchaseOrder",
+          "fields": [
+            {
+              "name": "id",
+              "type": "integer",
+              "required": true
+            },
+            {
+              "name": "supplier_id",
+              "type": "foreign_key",
+              "related_model": "Supplier",
+              "required": true
+            },
+            {
+              "name": "order_date",
+              "type": "date",
+              "required": true
+            },
+            {
+              "name": "delivery_date",
+              "type": "date",
+              "required": true
+            },
+            {
+              "name": "status",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "total_amount",
+              "type": "float",
+              "required": true
+            },
+            {
+              "name": "incoterm",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "created_at",
+              "type": "datetime",
+              "required": true
+            },
+            {
+              "name": "updated_at",
+              "type": "datetime",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "QualityCheck",
+          "fields": [
+            {
+              "name": "id",
+              "type": "integer",
+              "required": true
+            },
+            {
+              "name": "po_id",
+              "type": "foreign_key",
+              "related_model": "PurchaseOrder",
+              "required": true
+            },
+            {
+              "name": "inspector_id",
+              "type": "integer",
+              "required": true
+            },
+            {
+              "name": "check_date",
+              "type": "datetime",
+              "required": true
+            },
+            {
+              "name": "defects_found",
+              "type": "text",
+              "required": false
+            },
+            {
+              "name": "photos",
+              "type": "text",
+              "required": false
+            },
+            {
+              "name": "status",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "created_at",
+              "type": "datetime",
+              "required": true
+            },
+            {
+              "name": "updated_at",
+              "type": "datetime",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "Invoice",
+          "fields": [
+            {
+              "name": "id",
+              "type": "integer",
+              "required": true
+            },
+            {
+              "name": "po_id",
+              "type": "foreign_key",
+              "related_model": "PurchaseOrder",
+              "required": true
+            },
+            {
+              "name": "invoice_number",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "amount",
+              "type": "float",
+              "required": true
+            },
+            {
+              "name": "issue_date",
+              "type": "date",
+              "required": true
+            },
+            {
+              "name": "due_date",
+              "type": "date",
+              "required": true
+            },
+            {
+              "name": "status",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "created_at",
+              "type": "datetime",
+              "required": true
+            },
+            {
+              "name": "updated_at",
+              "type": "datetime",
+              "required": true
+            }
+          ]
+        }
+      ],
+      "api_endpoints": [
+        {
+          "name": "list_suppliers",
+          "path": "/suppliers",
+          "method": "GET",
+          "description": "Retrieve a list of all suppliers with filtering capabilities.",
+          "call_flow": [
+            "Authenticate user and check RBAC permissions",
+            "Query database for suppliers based on filters",
+            "Return paginated list of suppliers"
+          ],
+          "response_model": "SupplierListResponse"
+        },
+        {
+          "name": "create_supplier",
+          "path": "/suppliers",
+          "method": "POST",
+          "description": "Create a new supplier record in the system.",
+          "call_flow": [
+            "Authenticate user and verify procurement manager role",
+            "Validate supplier data against schema",
+            "Insert new supplier record into database",
+            "Generate audit log entry for creation",
+            "Return created supplier record"
+          ],
+          "request_model": "SupplierCreateRequest",
+          "response_model": "SupplierResponse"
+        },
+        {
+          "name": "get_supplier",
+          "path": "/suppliers/{id}",
+          "method": "GET",
+          "description": "Retrieve detailed information about a specific supplier.",
+          "call_flow": [
+            "Authenticate user and check RBAC permissions",
+            "Query database for supplier by ID",
+            "Return supplier details if found"
+          ],
+          "response_model": "SupplierResponse"
+        },
+        {
+          "name": "update_supplier",
+          "path": "/suppliers/{id}",
+          "method": "PUT",
+          "description": "Update an existing supplier record.",
+          "call_flow": [
+            "Authenticate user and verify procurement manager role",
+            "Validate supplier update data",
+            "Query database for existing supplier",
+            "Update supplier record with new data",
+            "Generate audit log entry for update",
+            "Return updated supplier record"
+          ],
+          "request_model": "SupplierUpdateRequest",
+          "response_model": "SupplierResponse"
+        },
+        {
+          "name": "delete_supplier",
+          "path": "/suppliers/{id}",
+          "method": "DELETE",
+          "description": "Remove a supplier from the system.",
+          "call_flow": [
+            "Authenticate user and verify procurement manager role",
+            "Check if supplier has active POs or materials",
+            "If no dependencies, delete supplier record",
+            "Generate audit log entry for deletion",
+            "Return success confirmation"
+          ],
+          "response_model": "DeleteResponse"
+        },
+        {
+          "name": "list_materials",
+          "path": "/materials",
+          "method": "GET",
+          "description": "Retrieve a list of all materials with supplier information.",
+          "call_flow": [
+            "Authenticate user and check RBAC permissions",
+            "Query database for materials with supplier joins",
+            "Apply any requested filters",
+            "Return paginated list of materials"
+          ],
+          "response_model": "MaterialListResponse"
+        },
+        {
+          "name": "create_material",
+          "path": "/materials",
+          "method": "POST",
+          "description": "Create a new material record in the system.",
+          "call_flow": [
+            "Authenticate user and verify procurement manager role",
+            "Validate material data including supplier reference",
+            "Insert new material record into database",
+            "Generate audit log entry for creation",
+            "Return created material record"
+          ],
+          "request_model": "MaterialCreateRequest",
+          "response_model": "MaterialResponse"
+        },
+        {
+          "name": "get_material",
+          "path": "/materials/{id}",
+          "method": "GET",
+          "description": "Retrieve detailed information about a specific material.",
+          "call_flow": [
+            "Authenticate user and check RBAC permissions",
+            "Query database for material by ID with supplier info",
+            "Return material details if found"
+          ],
+          "response_model": "MaterialResponse"
+        },
+        {
+          "name": "update_material",
+          "path": "/materials/{id}",
+          "method": "PUT",
+          "description": "Update an existing material record.",
+          "call_flow": [
+            "Authenticate user and verify procurement manager role",
+            "Validate material update data",
+            "Query database for existing material",
+            "Update material record with new data",
+            "Generate audit log entry for update",
+            "Return updated material record"
+          ],
+          "request_model": "MaterialUpdateRequest",
+          "response_model": "MaterialResponse"
+        },
+        {
+          "name": "delete_material",
+          "path": "/materials/{id}",
+          "method": "DELETE",
+          "description": "Remove a material from the system.",
+          "call_flow": [
+            "Authenticate user and verify procurement manager role",
+            "Check if material is referenced in any POs",
+            "If not referenced, delete material record",
+            "Generate audit log entry for deletion",
+            "Return success confirmation"
+          ],
+          "response_model": "DeleteResponse"
+        },
+        {
+          "name": "list_purchase_orders",
+          "path": "/purchase-orders",
+          "method": "GET",
+          "description": "Retrieve a list of all purchase orders with supplier and status information.",
+          "call_flow": [
+            "Authenticate user and check RBAC permissions",
+            "Query database for POs with supplier joins",
+            "Apply any requested filters (status, date range, supplier)",
+            "Return paginated list of POs"
+          ],
+          "response_model": "PurchaseOrderListResponse"
+        },
+        {
+          "name": "create_purchase_order",
+          "path": "/purchase-orders",
+          "method": "POST",
+          "description": "Create a new purchase order in the system.",
+          "call_flow": [
+            "Authenticate user and verify procurement manager role",
+            "Validate PO data including supplier reference",
+            "Calculate total amount based on line items",
+            "Insert new PO record into database",
+            "Generate audit log entry for creation",
+            "Return created PO record"
+          ],
+          "request_model": "PurchaseOrderCreateRequest",
+          "response_model": "PurchaseOrderResponse"
+        },
+        {
+          "name": "get_purchase_order",
+          "path": "/purchase-orders/{id}",
+          "method": "GET",
+          "description": "Retrieve detailed information about a specific purchase order.",
+          "call_flow": [
+            "Authenticate user and check RBAC permissions",
+            "Query database for PO by ID with supplier info",
+            "Return PO details if found"
+          ],
+          "response_model": "PurchaseOrderResponse"
+        },
+        {
+          "name": "update_purchase_order",
+          "path": "/purchase-orders/{id}",
+          "method": "PUT",
+          "description": "Update an existing purchase order.",
+          "call_flow": [
+            "Authenticate user and verify procurement manager role",
+            "Validate PO update data",
+            "Query database for existing PO",
+            "Update PO record with new data",
+            "Generate audit log entry for update",
+            "Return updated PO record"
+          ],
+          "request_model": "PurchaseOrderUpdateRequest",
+          "response_model": "PurchaseOrderResponse"
+        },
+        {
+          "name": "delete_purchase_order",
+          "path": "/purchase-orders/{id}",
+          "method": "DELETE",
+          "description": "Remove a purchase order from the system.",
+          "call_flow": [
+            "Authenticate user and verify procurement manager role",
+            "Check if PO has associated quality checks or invoices",
+            "If no dependencies, delete PO record",
+            "Generate audit log entry for deletion",
+            "Return success confirmation"
+          ],
+          "response_model": "DeleteResponse"
+        },
+        {
+          "name": "list_quality_checks",
+          "path": "/quality-checks",
+          "method": "GET",
+          "description": "Retrieve a list of all quality checks with PO information.",
+          "call_flow": [
+            "Authenticate user and check RBAC permissions",
+            "Query database for quality checks with PO joins",
+            "Apply any requested filters (date range, status)",
+            "Return paginated list of quality checks"
+          ],
+          "response_model": "QualityCheckListResponse"
+        },
+        {
+          "name": "create_quality_check",
+          "path": "/quality-checks",
+          "method": "POST",
+          "description": "Create a new quality check record in the system.",
+          "call_flow": [
+            "Authenticate user and verify quality auditor role",
+            "Validate quality check data including PO reference",
+            "Insert new quality check record into database",
+            "Generate audit log entry for creation",
+            "Return created quality check record"
+          ],
+          "request_model": "QualityCheckCreateRequest",
+          "response_model": "QualityCheckResponse"
+        },
+        {
+          "name": "get_quality_check",
+          "path": "/quality-checks/{id}",
+          "method": "GET",
+          "description": "Retrieve detailed information about a specific quality check.",
+          "call_flow": [
+            "Authenticate user and check RBAC permissions",
+            "Query database for quality check by ID with PO info",
+            "Return quality check details if found"
+          ],
+          "response_model": "QualityCheckResponse"
+        },
+        {
+          "name": "update_quality_check",
+          "path": "/quality-checks/{id}",
+          "method": "PUT",
+          "description": "Update an existing quality check record.",
+          "call_flow": [
+            "Authenticate user and verify quality auditor role",
+            "Validate quality check update data",
+            "Query database for existing quality check",
+            "Update quality check record with new data",
+            "Generate audit log entry for update",
+            "Return updated quality check record"
+          ],
+          "request_model": "QualityCheckUpdateRequest",
+          "response_model": "QualityCheckResponse"
+        },
+        {
+          "name": "delete_quality_check",
+          "path": "/quality-checks/{id}",
+          "method": "DELETE",
+          "description": "Remove a quality check from the system.",
+          "call_flow": [
+            "Authenticate user and verify quality auditor role",
+            "Delete quality check record",
+            "Generate audit log entry for deletion",
+            "Return success confirmation"
+          ],
+          "response_model": "DeleteResponse"
+        },
+        {
+          "name": "list_invoices",
+          "path": "/invoices",
+          "method": "GET",
+          "description": "Retrieve a list of all invoices with PO information.",
+          "call_flow": [
+            "Authenticate user and check RBAC permissions",
+            "Query database for invoices with PO joins",
+            "Apply any requested filters (status, date range)",
+            "Return paginated list of invoices"
+          ],
+          "response_model": "InvoiceListResponse"
+        },
+        {
+          "name": "create_invoice",
+          "path": "/invoices",
+          "method": "POST",
+          "description": "Create a new invoice record in the system.",
+          "call_flow": [
+            "Authenticate user and verify finance team role",
+            "Validate invoice data including PO reference",
+            "Insert new invoice record into database",
+            "Generate audit log entry for creation",
+            "Return created invoice record"
+          ],
+          "request_model": "InvoiceCreateRequest",
+          "response_model": "InvoiceResponse"
+        },
+        {
+          "name": "get_invoice",
+          "path": "/invoices/{id}",
+          "method": "GET",
+          "description": "Retrieve detailed information about a specific invoice.",
+          "call_flow": [
+            "Authenticate user and check RBAC permissions",
+            "Query database for invoice by ID with PO info",
+            "Return invoice details if found"
+          ],
+          "response_model": "InvoiceResponse"
+        },
+        {
+          "name": "update_invoice",
+          "path": "/invoices/{id}",
+          "method": "PUT",
+          "description": "Update an existing invoice record.",
+          "call_flow": [
+            "Authenticate user and verify finance team role",
+            "Validate invoice update data",
+            "Query database for existing invoice",
+            "Update invoice record with new data",
+            "Generate audit log entry for update",
+            "Return updated invoice record"
+          ],
+          "request_model": "InvoiceUpdateRequest",
+          "response_model": "InvoiceResponse"
+        },
+        {
+          "name": "delete_invoice",
+          "path": "/invoices/{id}",
+          "method": "DELETE",
+          "description": "Remove an invoice from the system.",
+          "call_flow": [
+            "Authenticate user and verify finance team role",
+            "Delete invoice record",
+            "Generate audit log entry for deletion",
+            "Return success confirmation"
+          ],
+          "response_model": "DeleteResponse"
+        }
+      ]
+    }
+  ]
+}

@@ -39,7 +39,7 @@ def get_ai_response(system_prompt: str, user_prompt: str, temperature: float = 0
             model=MODEL_ID,
             messages=messages,
             temperature=temperature,
-            max_tokens=6000, 
+            max_tokens=32768, 
             stream=False
         )
         
