@@ -1,0 +1,78 @@
+Please design and develop a comprehensive, bespoke ERP system tailored specifically to replicate and automate a critical part of the *supply chain and order fulfillment operations* of *Nike, focusing initially on **one key module* that demonstrates the full depth, robustness, and sophistication of a modern enterprise-grade ERP platform:
+
+*Procurement & Supplier Management (SRM) Module*
+
+This standalone module must fully encapsulate the complexities of Nike’s unique outsourced manufacturing model — where 100% of production is contracted to independent factories (primarily in Asia), Nike maintains strict oversight of quality, sustainability, and compliance, and procurement involves deep coordination with contract manufacturers who source raw materials from Nike-approved vendors. The module will showcase advanced workflow automation, external supplier collaboration, real-time visibility, compliance enforcement, and rigorous data security — making it an ideal stress test for handling global-scale, high-complexity supply chain processes.
+
+Nike’s SRM challenges include:
+- Managing long-term relationships with over 100 strategic contract factories and hundreds of tier-2 raw material suppliers.
+- Enforcing approved vendor lists, sustainability goals (e.g., Move to Zero carbon targets), labor standards, and ethical compliance.
+- Coordinating production in a model where ownership of finished goods typically transfers to Nike at the port of origin (FOB terms).
+- Supporting hybrid demand signals (make-to-stock for core products and triggers for make-to-order customization) via integration hooks to future demand/sales modules.
+
+The ERP must enforce *highly granular, role-based access control (RBAC)* throughout the module, with permissions configurable at the field, record, workflow step, action, and data visibility levels. All activities must generate comprehensive audit trails for compliance and risk management.
+
+### Procurement & Supplier Management (SRM) Module – Detailed Requirements
+
+*Key workflows to implement in depth:*
+
+1. *Material Requirements Planning (MRP):*
+   - Automatically explode multi-level Bills of Materials (BOMs) from approved product specifications.
+   - Generate net material and capacity requirements based on production plans, safety stock levels, current inventory, and incoming demand forecasts (via API hooks from future Demand Management module).
+   - Support time-phased planning with long lead times (typical for ocean freight from Asia).
+
+2. *Approved Supplier Database & Scorecards:*
+   - Maintain a central repository of contract factories and raw material vendors with detailed profiles (capabilities, certifications, sustainability ratings, audit history).
+   - Dynamic supplier scorecards calculating weighted scores across cost, quality, on-time delivery, compliance, and environmental impact.
+   - Automated alerts for expiring certifications or declining performance.
+
+3. *Request for Quotation (RFQ) & Vendor Selection:*
+   - Initiate RFQs for new materials or capacity based on MRP outputs.
+   - Distribute RFQs securely to pre-approved suppliers via portal.
+   - Collect, compare, and rank bids with side-by-side analytics.
+   - Workflow-driven selection and approval.
+
+4. *Purchase Order Management:*
+   - Generate and issue POs to contract manufacturers (not direct raw material suppliers).
+   - Support complex PO types: blanket orders for ongoing supply, scheduled releases, and pricing tiers.
+   - Include incoterms (e.g., FOB Vietnam), lead times, quality clauses, and sustainability requirements.
+   - Version control and change order tracking.
+
+5. *Production Scheduling & Real-Time Oversight:*
+   - Share approved production plans and schedules with factories via secure supplier portal.
+   - Mobile-friendly interface for Nike on-site staff to log daily production progress, delays, and issues.
+   - Real-time visibility dashboard showing planned vs. actual output across all factories.
+
+6. *Quality Control (QC) Tracking:*
+   - Digital inspection checklists customizable per product type.
+   - Support for photo/video uploads, defect classification, and non-conformance reporting.
+   - Multi-stage approval gates (in-process, final inspection, pre-shipment).
+   - Automated hold/release logic based on QC outcomes.
+
+7. *Finished Goods Completion & Ownership Transfer:*
+   - Factory-side scanning and confirmation of completed production runs.
+   - Automated trigger for ownership transfer to Nike (configurable by incoterm, e.g., at factory gate or port).
+   - Generation of advance shipping notices (ASNs) and container packing lists.
+   - Update virtual inventory records upon transfer.
+
+8. *Invoice Verification & Payment (Procure-to-Pay):*
+   - Three-way matching: PO ↔ Goods Receipt/Production Confirmation ↔ Supplier Invoice.
+   - Handle reimbursement model where factories pay raw material suppliers upfront and bill Nike.
+   - Tolerance checks, discrepancy workflows, and automated payment approvals.
+   - Integration hooks for future Finance module.
+
+*Granular Role-Based Permissions Examples (include a full permission matrix in the design):*
+- *External Supplier Portal Users (Factory Staff):* View only their assigned POs/schedules; upload production updates, QC photos, ASNs, and invoices; no access to other factories’ data, scorecards, or internal MRP/forecasts.
+- *Nike Procurement Managers:* Full CRUD access to supplier database, RFQs, POs, scorecards; approve vendor selections and major changes.
+- *On-Site Nike Quality Auditors:* Read production schedules; create/update QC records and defects; no access to financial or PO data.
+- *Sustainability & Compliance Team:* View audit history, certifications, and scorecard sustainability metrics; flag risks; read-only on operational data.
+- *Finance/AP Team:* Access only invoice matching, payment workflows, and PO financial fields; no visibility into QC or production progress.
+- *Executive Leadership:* Read-only dashboards and reports (e.g., supplier performance trends, risk exposure); no edit rights.
+
+*Additional Core Requirements:*
+- *Audit Trails & Compliance Logging:* Immutable logs of all actions, changes, approvals, and data views with user ID, timestamp, and context.
+- *External Collaboration Portals:* Dedicated, branded supplier and factory portals with limited, role-specific access.
+- *Dashboards & Analytics:* Role-tailored KPIs such as on-time delivery %, defect rates, supplier scorecard trends, MRP forecast vs. actual, and compliance status.
+- *Mobile Access:* Responsive design and native mobile support for field-based QC and production updates.
+- *Security & Scalability:* Cloud-native, multi-tenant capable (for supplier isolation), support for thousands of concurrent users, multi-language/currency, encryption at rest/in transit.
+- *Extensibility:* Clean APIs and webhooks for future integration with Demand Management, PLM, WMS, and Finance modules (e.g., push/pull demand forecasts, receive production commitments).
