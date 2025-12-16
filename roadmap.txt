@@ -1,0 +1,58 @@
+# Project Roadmap: Industry Standards for TheFactory
+
+Based on the current architecture (Blueprint-driven, self-healing agents) and the standardized file structure, here is the roadmap to bring "TheFactory" up to industry standards.
+
+### 1. Security: Role-Based Access Control (RBAC)
+An ERP without security is just a database viewer. Industry standards require strict permissioning.
+
+*   **The Gap:** Currently, your `routers` likely expose endpoints to anyone.
+*   **The Fix:**
+    *   **Architect:** Update `blueprint_schema.json` to include a `permissions` array for every endpoint (e.g., `["admin", "inventory_manager"]`).
+    *   **Engineer:** Update the router generation template to inject a dependency.
+    *   **Code Example:**
+        ```python
+        # backend/routers/inventory_router.py
+        @router.post("/", dependencies=[Depends(require_role("inventory_manager"))])
+        def create_item(...): ...
+        ```
+
+### 2. Data Integrity: Database Migrations (Alembic)
+You are currently regenerating `database.py` or models. In a real production ERP, you cannot drop tables when the schema changes because you will lose customer data.
+
+*   **The Gap:** Lack of schema version control.
+*   **The Fix:**
+    *   Integrate **Alembic**.
+    *   When the **Architect** changes the Blueprint, the **Engineer** should not just rewrite `models.py`. It should generate an Alembic migration script (e.g., `versions/1234_add_stock_column.py`) and apply it.
+
+### 3. Frontend Modernization: HTMX (Fitting your Structure)
+Your `path_structure_info.md` defines a structure using `templates/` (HTML) and `static/js`.
+*   **The Gap:** Traditional full-page reloads (standard HTML forms) feel "old" and clunky for ERP data entry. React/Next.js adds massive build complexity (npm, webpack) which is hard for an AI to manage file-by-file.
+*   **The Fix:** Adopt **HTMX**.
+    *   It allows you to keep your Python/Jinja2 structure (`templates/inventory_page.html`).
+    *   You get "Single Page App" feel (smooth updates without reload) by adding attributes like `hx-post="/api/inventory"` directly in the HTML.
+    *   This aligns perfectly with your file naming convention and reduces the "Engineer's" cognitive load (no complex JS build steps).
+
+### 4. Testing: Proactive vs. Reactive
+Currently, you have a "Runtime Defense" that checks if the server starts. This is good, but it's not a functional test.
+
+*   **The Gap:** You don't know if the logic *actually works*, only that it doesn't crash.
+*   **The Fix:** The Engineer must generate a `tests/` folder mirroring your structure.
+    *   `backend/routers/inventory_router.py` -> `tests/routers/test_inventory_router.py`
+    *   Use `pytest` and `TestClient`.
+    *   **Standard:** The "Defense" loop should run `pytest`, not just try to start the server.
+
+### 5. API Standardization: Strict Typing
+Your `path_structure_info.md` correctly separates `schemas` (Pydantic) from `models` (ORM). This is excellent.
+
+*   **The Next Step:** Enforce **Response Models**.
+    *   Ensure every `@router.get` decorator explicitly declares `response_model=List[InventorySchema]`.
+    *   This ensures the API documentation (Swagger/OpenAPI) is auto-generated correctly, which is critical for third-party integrations (a key ERP requirement).
+
+### Summary of Immediate Action Items
+
+| Component | Action | Why? |
+| :--- | :--- | :--- |
+| **Architect** | Add `auth` and `permissions` fields to Blueprint schema. | Security is mandatory for ERPs. |
+| **Engineer** | Switch from "Overwrite DB" to "Generate Migration". | Prevents data loss during updates. |
+| **Frontend** | Inject `htmx.min.js` into the base template. | Modern UX without React complexity. |
+| **QA** | Generate `test_[module].py` alongside code. | Verifies logic, not just syntax. |

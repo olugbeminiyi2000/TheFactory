@@ -1,7 +1,12 @@
 import os
 import time
+import logging
 from dotenv import load_dotenv
 from huggingface_hub import InferenceClient
+
+# Configure logging
+logging.basicConfig(filename='ai_errors.log', level=logging.ERROR, 
+                    format='%(asctime)s - %(levelname)s - %(message)s')
 
 # Load environment variables
 load_dotenv()
@@ -21,11 +26,15 @@ def get_ai_response(system_prompt: str, user_prompt: str, temperature: float = 0
     """
     custom_url = os.getenv("HF_API_URL")
     
-    # Initialize client with api_key as requested
+    # Ensure the token is set in the environment for the client to pick up reliably
+    if HF_TOKEN:
+        os.environ["HF_TOKEN"] = HF_TOKEN
+
+    # Initialize client with token (prefer 'token' over 'api_key')
     if custom_url:
-        client = InferenceClient(base_url=custom_url, api_key=HF_TOKEN)
+        client = InferenceClient(base_url=custom_url, token=HF_TOKEN)
     else:
-        client = InferenceClient(api_key=HF_TOKEN)
+        client = InferenceClient(token=HF_TOKEN)
     
     messages = [
         {"role": "system", "content": system_prompt},
@@ -45,7 +54,9 @@ def get_ai_response(system_prompt: str, user_prompt: str, temperature: float = 0
         
         return completion.choices[0].message.content
     except Exception as e:
-        print(f"Error calling AI API: {e}")
+        error_msg = f"Error calling AI API: {e}"
+        print(error_msg)
+        logging.error(error_msg, exc_info=True)
         return ""
 
 if __name__ == "__main__":

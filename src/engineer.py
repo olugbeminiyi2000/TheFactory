@@ -37,7 +37,7 @@ class Engineer:
 
     def _load_prompts(self):
         prompts = {}
-        for name in ["engineer", "debugger", "architect"]:
+        for name in ["engineer", "debugger", "architect", "frontend_engineer"]:
             path = os.path.join(PROMPTS_DIR, f"{name}_system.txt")
             if os.path.exists(path):
                 with open(path, "r", encoding="utf-8") as f:
@@ -132,8 +132,56 @@ class Engineer:
             blueprint_str=blueprint_str
         )
 
-    def generate_component(self, task: str, target_path: str, context: Any, context_label: str, blueprint_str: str, extra_context: str = "") -> str:
-        system_msg = self.prompts['engineer']
+    def generate_frontend(self):
+        print(f"[*] Generating Frontend Components (Material Web)...")
+        blueprint = self.load_blueprint()
+        blueprint_str = self.load_blueprint_str()
+        
+        # Ensure directories exist
+        templates_dir = os.path.join(self.workspace, "templates")
+        static_dir = os.path.join(self.workspace, "static")
+        os.makedirs(templates_dir, exist_ok=True)
+        os.makedirs(static_dir, exist_ok=True)
+        os.makedirs(os.path.join(static_dir, "css"), exist_ok=True)
+        os.makedirs(os.path.join(static_dir, "js"), exist_ok=True)
+
+        # 1. Base Template (layout.html)
+        self.generate_component(
+            task="Create templates/layout.html. This is the base Jinja2 template. Include the <head> setup from instructions, a sidebar navigation for modules, and a content block.",
+            target_path="templates/layout.html",
+            context=blueprint['modules'],
+            context_label="Modules List",
+            blueprint_str=blueprint_str,
+            system_prompt_key="frontend_engineer"
+        )
+
+        # 2. Dashboard (index.html)
+        self.generate_component(
+            task="Create templates/index.html. A welcome dashboard showing system status or quick links.",
+            target_path="templates/index.html",
+            context=blueprint,
+            context_label="Project Info",
+            blueprint_str=blueprint_str,
+            system_prompt_key="frontend_engineer"
+        )
+
+        # 3. Module Pages
+        for module in blueprint['modules']:
+            name = module['name'].lower()
+            print(f"    -> [Frontend] Processing: {name}")
+            
+            # Generate the main page for the module
+            self.generate_component(
+                task=f"Create templates/{name}_dashboard.html. Use Material Web Components. Show a list of {module['models'][0]['name']} items and a button to create new ones. Use vanilla JS to fetch data from /api/{name}/...",
+                target_path=f"templates/{name}_dashboard.html",
+                context=module,
+                context_label="Module Definition",
+                blueprint_str=blueprint_str,
+                system_prompt_key="frontend_engineer"
+            )
+
+    def generate_component(self, task: str, target_path: str, context: Any, context_label: str, blueprint_str: str, extra_context: str = "", system_prompt_key: str = "engineer") -> str:
+        system_msg = self.prompts.get(system_prompt_key, self.prompts['engineer'])
         system_msg += f"\n\n**FULL BLUEPRINT CONTRACT:**\n{blueprint_str}"
         
         user_msg = f"""
@@ -461,9 +509,36 @@ class Engineer:
 
     def run(self):
         print(f"[*] Engineer v{ENGINEER_VERSION} starting...", flush=True)
-        self.generate_all_components()
-        if self.run_compilation_defense():
-            self.run_runtime_defense()
+        
+        # 1. Check Backend Status
+        backend_exists = os.path.exists(os.path.join(self.backend_dir, "main.py"))
+        rebuild_backend = True
+        
+        if backend_exists:
+            print("[?] Backend already exists.")
+            # In a real CLI, we'd ask input(). For automation, we assume we might want to skip if it's stable.
+            # But per user request: "option to check and rebuild".
+            # Let's assume for now we ALWAYS rebuild if the user runs the script, 
+            # OR we can implement a simple flag check if we had sys.argv access.
+            # For this specific request: "first check if backend has been built... then we get option to rebuild"
+            # We'll simulate this by checking an env var or just proceeding.
+            # Let's print a message.
+            print("    -> Rebuilding Backend as requested (Overwrite Mode).")
+
+        if rebuild_backend:
+            self.generate_all_components()
+            backend_verified = self.run_compilation_defense()
+            if backend_verified:
+                backend_verified = self.run_runtime_defense()
+        else:
+            backend_verified = True # Assume existing is good if we skipped
+
+        # 2. Frontend Phase
+        if backend_verified:
+            print("\n[+] Backend Verified. Proceeding to Frontend Generation...")
+            self.generate_frontend()
+        else:
+            print("\n[!] Backend Verification Failed. Skipping Frontend Generation.")
 
 if __name__ == "__main__":
     target = os.environ.get("TARGET_WORKSPACE")

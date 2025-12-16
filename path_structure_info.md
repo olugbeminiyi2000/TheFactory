@@ -44,4 +44,4 @@ Trace Errors: If an issue is reported on the sales page, the AI knows to check s
 
 Verify Connections: It can ensure that a new template file (hr_page.html) correctly links its corresponding static assets (/static/css/hr_style.css).
 
-Predict Paths for New Files: If a new module, reporting, is added, the AI knows exactly what file names and paths to generate.
+Predict Paths for New Files: If a new module, reporting, is added, the AI knows exactly what file names and paths to generate. 
