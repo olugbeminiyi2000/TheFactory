@@ -1,0 +1,1320 @@
+2025-12-15 04:18:36,920 - ERROR - Error calling AI API: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f6ffd-7599b2715c0ea6d64787c3b9;c21744be-e6ef-40d7-9280-ba4e528ecdf6)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.
+Traceback (most recent call last):
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 407, in hf_raise_for_status
+    response.raise_for_status()
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\requests\models.py", line 1021, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "c:\Users\Excel\Desktop\Github Projects\TheFactory\src\ai_engine.py", line 47, in get_ai_response
+    completion = client.chat.completions.create(
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 919, in chat_completion
+    data = self._inner_post(request_parameters, stream=stream)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 275, in _inner_post
+    hf_raise_for_status(response)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 480, in hf_raise_for_status
+    raise _format(HfHubHTTPError, str(e), response) from e
+huggingface_hub.errors.HfHubHTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f6ffd-7599b2715c0ea6d64787c3b9;c21744be-e6ef-40d7-9280-ba4e528ecdf6)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.
+2025-12-15 04:18:37,315 - ERROR - Error calling AI API: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f6ffd-4a0eeca6227b47683b2213d7;3573154b-05b4-4b5c-a65e-7ac6c4529187)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.
+Traceback (most recent call last):
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 407, in hf_raise_for_status
+    response.raise_for_status()
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\requests\models.py", line 1021, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "c:\Users\Excel\Desktop\Github Projects\TheFactory\src\ai_engine.py", line 47, in get_ai_response
+    completion = client.chat.completions.create(
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 919, in chat_completion
+    data = self._inner_post(request_parameters, stream=stream)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 275, in _inner_post
+    hf_raise_for_status(response)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 480, in hf_raise_for_status
+    raise _format(HfHubHTTPError, str(e), response) from e
+huggingface_hub.errors.HfHubHTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f6ffd-4a0eeca6227b47683b2213d7;3573154b-05b4-4b5c-a65e-7ac6c4529187)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.
+2025-12-15 04:18:37,627 - ERROR - Error calling AI API: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f6ffe-3d47fc0c590301a966c25516;7dd0ce4e-35ce-42a5-95b1-37877a1d15b6)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.
+Traceback (most recent call last):
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 407, in hf_raise_for_status
+    response.raise_for_status()
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\requests\models.py", line 1021, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "c:\Users\Excel\Desktop\Github Projects\TheFactory\src\ai_engine.py", line 47, in get_ai_response
+    completion = client.chat.completions.create(
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 919, in chat_completion
+    data = self._inner_post(request_parameters, stream=stream)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 275, in _inner_post
+    hf_raise_for_status(response)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 480, in hf_raise_for_status
+    raise _format(HfHubHTTPError, str(e), response) from e
+huggingface_hub.errors.HfHubHTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f6ffe-3d47fc0c590301a966c25516;7dd0ce4e-35ce-42a5-95b1-37877a1d15b6)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.
+2025-12-15 04:18:37,940 - ERROR - Error calling AI API: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f6ffe-15eaefa54c323851784d922a;dd5f2d8e-95d9-449a-85cd-e686a9137022)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.
+Traceback (most recent call last):
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 407, in hf_raise_for_status
+    response.raise_for_status()
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\requests\models.py", line 1021, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "c:\Users\Excel\Desktop\Github Projects\TheFactory\src\ai_engine.py", line 47, in get_ai_response
+    completion = client.chat.completions.create(
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 919, in chat_completion
+    data = self._inner_post(request_parameters, stream=stream)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 275, in _inner_post
+    hf_raise_for_status(response)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 480, in hf_raise_for_status
+    raise _format(HfHubHTTPError, str(e), response) from e
+huggingface_hub.errors.HfHubHTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f6ffe-15eaefa54c323851784d922a;dd5f2d8e-95d9-449a-85cd-e686a9137022)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.
+2025-12-15 04:18:38,448 - ERROR - Error calling AI API: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f6ffe-2f692c653074e64a67278448;0a0a4a49-38eb-44b0-a83c-7e3c57f4070a)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.
+Traceback (most recent call last):
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 407, in hf_raise_for_status
+    response.raise_for_status()
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\requests\models.py", line 1021, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "c:\Users\Excel\Desktop\Github Projects\TheFactory\src\ai_engine.py", line 47, in get_ai_response
+    completion = client.chat.completions.create(
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 919, in chat_completion
+    data = self._inner_post(request_parameters, stream=stream)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 275, in _inner_post
+    hf_raise_for_status(response)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 480, in hf_raise_for_status
+    raise _format(HfHubHTTPError, str(e), response) from e
+huggingface_hub.errors.HfHubHTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f6ffe-2f692c653074e64a67278448;0a0a4a49-38eb-44b0-a83c-7e3c57f4070a)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.
+2025-12-15 04:18:38,854 - ERROR - Error calling AI API: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f6fff-65325e2a78bbd9624e54da4e;e29dde0d-60b1-4f62-9faa-a4ff1cf86920)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.
+Traceback (most recent call last):
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 407, in hf_raise_for_status
+    response.raise_for_status()
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\requests\models.py", line 1021, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "c:\Users\Excel\Desktop\Github Projects\TheFactory\src\ai_engine.py", line 47, in get_ai_response
+    completion = client.chat.completions.create(
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 919, in chat_completion
+    data = self._inner_post(request_parameters, stream=stream)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 275, in _inner_post
+    hf_raise_for_status(response)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 480, in hf_raise_for_status
+    raise _format(HfHubHTTPError, str(e), response) from e
+huggingface_hub.errors.HfHubHTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f6fff-65325e2a78bbd9624e54da4e;e29dde0d-60b1-4f62-9faa-a4ff1cf86920)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.
+2025-12-15 04:18:39,381 - ERROR - Error calling AI API: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f6fff-727b985e4ba5d65e08e0d685;151891fe-18d7-43b9-a610-e12f6f4bc5b7)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.
+Traceback (most recent call last):
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 407, in hf_raise_for_status
+    response.raise_for_status()
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\requests\models.py", line 1021, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "c:\Users\Excel\Desktop\Github Projects\TheFactory\src\ai_engine.py", line 47, in get_ai_response
+    completion = client.chat.completions.create(
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 919, in chat_completion
+    data = self._inner_post(request_parameters, stream=stream)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 275, in _inner_post
+    hf_raise_for_status(response)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 480, in hf_raise_for_status
+    raise _format(HfHubHTTPError, str(e), response) from e
+huggingface_hub.errors.HfHubHTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f6fff-727b985e4ba5d65e08e0d685;151891fe-18d7-43b9-a610-e12f6f4bc5b7)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.
+2025-12-15 04:18:40,000 - ERROR - Error calling AI API: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f7000-7bf122701beca1b05d02ece0;c756775b-d420-4c35-8dcd-63b0f86a0f1c)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.
+Traceback (most recent call last):
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 407, in hf_raise_for_status
+    response.raise_for_status()
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\requests\models.py", line 1021, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "c:\Users\Excel\Desktop\Github Projects\TheFactory\src\ai_engine.py", line 47, in get_ai_response
+    completion = client.chat.completions.create(
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 919, in chat_completion
+    data = self._inner_post(request_parameters, stream=stream)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 275, in _inner_post
+    hf_raise_for_status(response)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 480, in hf_raise_for_status
+    raise _format(HfHubHTTPError, str(e), response) from e
+huggingface_hub.errors.HfHubHTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f7000-7bf122701beca1b05d02ece0;c756775b-d420-4c35-8dcd-63b0f86a0f1c)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.
+2025-12-15 04:18:40,445 - ERROR - Error calling AI API: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f7000-0d83800c7c423e9125349fad;e5115262-ff2d-456c-b797-0347fb001310)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.
+Traceback (most recent call last):
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 407, in hf_raise_for_status
+    response.raise_for_status()
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\requests\models.py", line 1021, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "c:\Users\Excel\Desktop\Github Projects\TheFactory\src\ai_engine.py", line 47, in get_ai_response
+    completion = client.chat.completions.create(
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 919, in chat_completion
+    data = self._inner_post(request_parameters, stream=stream)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 275, in _inner_post
+    hf_raise_for_status(response)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 480, in hf_raise_for_status
+    raise _format(HfHubHTTPError, str(e), response) from e
+huggingface_hub.errors.HfHubHTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f7000-0d83800c7c423e9125349fad;e5115262-ff2d-456c-b797-0347fb001310)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.
+2025-12-15 04:18:41,123 - ERROR - Error calling AI API: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f7001-62fccc40614f70cb772639ea;d2911be6-4fcd-4426-842f-58b8371720f5)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.
+Traceback (most recent call last):
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 407, in hf_raise_for_status
+    response.raise_for_status()
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\requests\models.py", line 1021, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "c:\Users\Excel\Desktop\Github Projects\TheFactory\src\ai_engine.py", line 47, in get_ai_response
+    completion = client.chat.completions.create(
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 919, in chat_completion
+    data = self._inner_post(request_parameters, stream=stream)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 275, in _inner_post
+    hf_raise_for_status(response)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 480, in hf_raise_for_status
+    raise _format(HfHubHTTPError, str(e), response) from e
+huggingface_hub.errors.HfHubHTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f7001-62fccc40614f70cb772639ea;d2911be6-4fcd-4426-842f-58b8371720f5)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.
+2025-12-15 04:18:41,615 - ERROR - Error calling AI API: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f7002-212bccb248606d57104c2b10;5cd79ffd-214f-4b01-9f7d-a5a213af32fb)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.
+Traceback (most recent call last):
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 407, in hf_raise_for_status
+    response.raise_for_status()
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\requests\models.py", line 1021, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "c:\Users\Excel\Desktop\Github Projects\TheFactory\src\ai_engine.py", line 47, in get_ai_response
+    completion = client.chat.completions.create(
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 919, in chat_completion
+    data = self._inner_post(request_parameters, stream=stream)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 275, in _inner_post
+    hf_raise_for_status(response)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 480, in hf_raise_for_status
+    raise _format(HfHubHTTPError, str(e), response) from e
+huggingface_hub.errors.HfHubHTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f7002-212bccb248606d57104c2b10;5cd79ffd-214f-4b01-9f7d-a5a213af32fb)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.
+2025-12-15 04:18:42,122 - ERROR - Error calling AI API: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f7002-0da272ab6cf0f23c1298208c;86cd2d00-2ce4-4378-b7bd-d2af68665350)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.
+Traceback (most recent call last):
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 407, in hf_raise_for_status
+    response.raise_for_status()
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\requests\models.py", line 1021, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "c:\Users\Excel\Desktop\Github Projects\TheFactory\src\ai_engine.py", line 47, in get_ai_response
+    completion = client.chat.completions.create(
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 919, in chat_completion
+    data = self._inner_post(request_parameters, stream=stream)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 275, in _inner_post
+    hf_raise_for_status(response)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 480, in hf_raise_for_status
+    raise _format(HfHubHTTPError, str(e), response) from e
+huggingface_hub.errors.HfHubHTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f7002-0da272ab6cf0f23c1298208c;86cd2d00-2ce4-4378-b7bd-d2af68665350)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.
+2025-12-15 04:18:42,609 - ERROR - Error calling AI API: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f7003-397d5927106ce3f151bbcdb1;8d1fa0fd-f6ff-4807-8e01-1f7c295d489c)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.
+Traceback (most recent call last):
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 407, in hf_raise_for_status
+    response.raise_for_status()
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\requests\models.py", line 1021, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "c:\Users\Excel\Desktop\Github Projects\TheFactory\src\ai_engine.py", line 47, in get_ai_response
+    completion = client.chat.completions.create(
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 919, in chat_completion
+    data = self._inner_post(request_parameters, stream=stream)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 275, in _inner_post
+    hf_raise_for_status(response)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 480, in hf_raise_for_status
+    raise _format(HfHubHTTPError, str(e), response) from e
+huggingface_hub.errors.HfHubHTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f7003-397d5927106ce3f151bbcdb1;8d1fa0fd-f6ff-4807-8e01-1f7c295d489c)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.
+2025-12-15 04:18:43,087 - ERROR - Error calling AI API: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f7003-25a8312b1965097e3c218da4;76f6509a-f968-4d54-818e-a8a5f4ff122a)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.
+Traceback (most recent call last):
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 407, in hf_raise_for_status
+    response.raise_for_status()
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\requests\models.py", line 1021, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "c:\Users\Excel\Desktop\Github Projects\TheFactory\src\ai_engine.py", line 47, in get_ai_response
+    completion = client.chat.completions.create(
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 919, in chat_completion
+    data = self._inner_post(request_parameters, stream=stream)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 275, in _inner_post
+    hf_raise_for_status(response)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 480, in hf_raise_for_status
+    raise _format(HfHubHTTPError, str(e), response) from e
+huggingface_hub.errors.HfHubHTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f7003-25a8312b1965097e3c218da4;76f6509a-f968-4d54-818e-a8a5f4ff122a)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.
+2025-12-15 04:18:43,593 - ERROR - Error calling AI API: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f7004-6dd70e5453dc944b5c2bb1ec;3f97bb51-32cc-4f23-b037-a4039eeb5d4e)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.
+Traceback (most recent call last):
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 407, in hf_raise_for_status
+    response.raise_for_status()
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\requests\models.py", line 1021, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "c:\Users\Excel\Desktop\Github Projects\TheFactory\src\ai_engine.py", line 47, in get_ai_response
+    completion = client.chat.completions.create(
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 919, in chat_completion
+    data = self._inner_post(request_parameters, stream=stream)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 275, in _inner_post
+    hf_raise_for_status(response)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 480, in hf_raise_for_status
+    raise _format(HfHubHTTPError, str(e), response) from e
+huggingface_hub.errors.HfHubHTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f7004-6dd70e5453dc944b5c2bb1ec;3f97bb51-32cc-4f23-b037-a4039eeb5d4e)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.
+2025-12-15 04:18:44,066 - ERROR - Error calling AI API: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f7004-7326f9aa2199c071634a9ff4;865cd283-720c-4342-ad5c-110340a9a436)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.
+Traceback (most recent call last):
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 407, in hf_raise_for_status
+    response.raise_for_status()
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\requests\models.py", line 1021, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "c:\Users\Excel\Desktop\Github Projects\TheFactory\src\ai_engine.py", line 47, in get_ai_response
+    completion = client.chat.completions.create(
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 919, in chat_completion
+    data = self._inner_post(request_parameters, stream=stream)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 275, in _inner_post
+    hf_raise_for_status(response)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 480, in hf_raise_for_status
+    raise _format(HfHubHTTPError, str(e), response) from e
+huggingface_hub.errors.HfHubHTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f7004-7326f9aa2199c071634a9ff4;865cd283-720c-4342-ad5c-110340a9a436)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.
+2025-12-15 04:18:44,578 - ERROR - Error calling AI API: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f7005-28fee03d4b6b5fd32448d2f0;8a4a8d55-03a4-43e4-b73c-9768d5c07dc8)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.
+Traceback (most recent call last):
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 407, in hf_raise_for_status
+    response.raise_for_status()
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\requests\models.py", line 1021, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "c:\Users\Excel\Desktop\Github Projects\TheFactory\src\ai_engine.py", line 47, in get_ai_response
+    completion = client.chat.completions.create(
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 919, in chat_completion
+    data = self._inner_post(request_parameters, stream=stream)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 275, in _inner_post
+    hf_raise_for_status(response)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 480, in hf_raise_for_status
+    raise _format(HfHubHTTPError, str(e), response) from e
+huggingface_hub.errors.HfHubHTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f7005-28fee03d4b6b5fd32448d2f0;8a4a8d55-03a4-43e4-b73c-9768d5c07dc8)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.
+2025-12-15 04:18:45,550 - ERROR - Error calling AI API: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f7006-04d4699877fec1471c1562bf;11170401-cef8-4996-84dd-27c75189dfd3)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.
+Traceback (most recent call last):
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 407, in hf_raise_for_status
+    response.raise_for_status()
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\requests\models.py", line 1021, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "c:\Users\Excel\Desktop\Github Projects\TheFactory\src\ai_engine.py", line 47, in get_ai_response
+    completion = client.chat.completions.create(
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 919, in chat_completion
+    data = self._inner_post(request_parameters, stream=stream)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 275, in _inner_post
+    hf_raise_for_status(response)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 480, in hf_raise_for_status
+    raise _format(HfHubHTTPError, str(e), response) from e
+huggingface_hub.errors.HfHubHTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f7006-04d4699877fec1471c1562bf;11170401-cef8-4996-84dd-27c75189dfd3)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.
+2025-12-15 04:18:46,025 - ERROR - Error calling AI API: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f7006-3e9c278f50994c5a22638798;4fa528a8-e0c2-49ca-af4c-f17e9f02ffab)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.
+Traceback (most recent call last):
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 407, in hf_raise_for_status
+    response.raise_for_status()
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\requests\models.py", line 1021, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "c:\Users\Excel\Desktop\Github Projects\TheFactory\src\ai_engine.py", line 47, in get_ai_response
+    completion = client.chat.completions.create(
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 919, in chat_completion
+    data = self._inner_post(request_parameters, stream=stream)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 275, in _inner_post
+    hf_raise_for_status(response)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 480, in hf_raise_for_status
+    raise _format(HfHubHTTPError, str(e), response) from e
+huggingface_hub.errors.HfHubHTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f7006-3e9c278f50994c5a22638798;4fa528a8-e0c2-49ca-af4c-f17e9f02ffab)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.
+2025-12-15 04:18:46,487 - ERROR - Error calling AI API: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f7006-10e52ad6312bf2ba7a9eaf6c;d8397b4d-a7cd-4b2a-91b2-d8c2cb9e1dfc)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.
+Traceback (most recent call last):
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 407, in hf_raise_for_status
+    response.raise_for_status()
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\requests\models.py", line 1021, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "c:\Users\Excel\Desktop\Github Projects\TheFactory\src\ai_engine.py", line 47, in get_ai_response
+    completion = client.chat.completions.create(
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 919, in chat_completion
+    data = self._inner_post(request_parameters, stream=stream)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 275, in _inner_post
+    hf_raise_for_status(response)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 480, in hf_raise_for_status
+    raise _format(HfHubHTTPError, str(e), response) from e
+huggingface_hub.errors.HfHubHTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f7006-10e52ad6312bf2ba7a9eaf6c;d8397b4d-a7cd-4b2a-91b2-d8c2cb9e1dfc)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.
+2025-12-15 04:18:46,959 - ERROR - Error calling AI API: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f7007-0641e1cb16a2cbd639c6cde9;ca6e6e9c-16df-41d4-b23c-e6e86fead795)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.
+Traceback (most recent call last):
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 407, in hf_raise_for_status
+    response.raise_for_status()
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\requests\models.py", line 1021, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "c:\Users\Excel\Desktop\Github Projects\TheFactory\src\ai_engine.py", line 47, in get_ai_response
+    completion = client.chat.completions.create(
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 919, in chat_completion
+    data = self._inner_post(request_parameters, stream=stream)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 275, in _inner_post
+    hf_raise_for_status(response)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 480, in hf_raise_for_status
+    raise _format(HfHubHTTPError, str(e), response) from e
+huggingface_hub.errors.HfHubHTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f7007-0641e1cb16a2cbd639c6cde9;ca6e6e9c-16df-41d4-b23c-e6e86fead795)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.
+2025-12-15 04:18:47,438 - ERROR - Error calling AI API: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f7007-766ea3dd03e2dd434adf5737;192382d7-7a1f-487b-938b-4350251dfeb4)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.
+Traceback (most recent call last):
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 407, in hf_raise_for_status
+    response.raise_for_status()
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\requests\models.py", line 1021, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "c:\Users\Excel\Desktop\Github Projects\TheFactory\src\ai_engine.py", line 47, in get_ai_response
+    completion = client.chat.completions.create(
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 919, in chat_completion
+    data = self._inner_post(request_parameters, stream=stream)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 275, in _inner_post
+    hf_raise_for_status(response)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 480, in hf_raise_for_status
+    raise _format(HfHubHTTPError, str(e), response) from e
+huggingface_hub.errors.HfHubHTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f7007-766ea3dd03e2dd434adf5737;192382d7-7a1f-487b-938b-4350251dfeb4)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.
+2025-12-15 04:18:48,342 - ERROR - Error calling AI API: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f7008-057cfb040519b16d0f6c5904;3e083a4a-fa66-4265-acfa-0f046a97feb9)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.
+Traceback (most recent call last):
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 407, in hf_raise_for_status
+    response.raise_for_status()
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\requests\models.py", line 1021, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "c:\Users\Excel\Desktop\Github Projects\TheFactory\src\ai_engine.py", line 47, in get_ai_response
+    completion = client.chat.completions.create(
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 919, in chat_completion
+    data = self._inner_post(request_parameters, stream=stream)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 275, in _inner_post
+    hf_raise_for_status(response)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 480, in hf_raise_for_status
+    raise _format(HfHubHTTPError, str(e), response) from e
+huggingface_hub.errors.HfHubHTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f7008-057cfb040519b16d0f6c5904;3e083a4a-fa66-4265-acfa-0f046a97feb9)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.
+2025-12-15 04:18:48,841 - ERROR - Error calling AI API: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f7009-2e011a753bc9fe68175dada4;eba26962-215e-451c-b440-7aaeaea4a125)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.
+Traceback (most recent call last):
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 407, in hf_raise_for_status
+    response.raise_for_status()
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\requests\models.py", line 1021, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "c:\Users\Excel\Desktop\Github Projects\TheFactory\src\ai_engine.py", line 47, in get_ai_response
+    completion = client.chat.completions.create(
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 919, in chat_completion
+    data = self._inner_post(request_parameters, stream=stream)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 275, in _inner_post
+    hf_raise_for_status(response)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 480, in hf_raise_for_status
+    raise _format(HfHubHTTPError, str(e), response) from e
+huggingface_hub.errors.HfHubHTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f7009-2e011a753bc9fe68175dada4;eba26962-215e-451c-b440-7aaeaea4a125)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.
+2025-12-15 04:18:49,359 - ERROR - Error calling AI API: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f7009-1800d67963e8ef82321fb504;b60de0a8-74c1-4b19-8aea-392147adf344)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.
+Traceback (most recent call last):
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 407, in hf_raise_for_status
+    response.raise_for_status()
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\requests\models.py", line 1021, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "c:\Users\Excel\Desktop\Github Projects\TheFactory\src\ai_engine.py", line 47, in get_ai_response
+    completion = client.chat.completions.create(
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 919, in chat_completion
+    data = self._inner_post(request_parameters, stream=stream)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 275, in _inner_post
+    hf_raise_for_status(response)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 480, in hf_raise_for_status
+    raise _format(HfHubHTTPError, str(e), response) from e
+huggingface_hub.errors.HfHubHTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f7009-1800d67963e8ef82321fb504;b60de0a8-74c1-4b19-8aea-392147adf344)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.
+2025-12-15 04:18:49,857 - ERROR - Error calling AI API: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f700a-189f15590b71d9624dab686a;a637116e-3422-4cab-9641-92389015de85)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.
+Traceback (most recent call last):
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 407, in hf_raise_for_status
+    response.raise_for_status()
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\requests\models.py", line 1021, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "c:\Users\Excel\Desktop\Github Projects\TheFactory\src\ai_engine.py", line 47, in get_ai_response
+    completion = client.chat.completions.create(
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 919, in chat_completion
+    data = self._inner_post(request_parameters, stream=stream)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 275, in _inner_post
+    hf_raise_for_status(response)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 480, in hf_raise_for_status
+    raise _format(HfHubHTTPError, str(e), response) from e
+huggingface_hub.errors.HfHubHTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f700a-189f15590b71d9624dab686a;a637116e-3422-4cab-9641-92389015de85)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.
+2025-12-15 04:18:50,376 - ERROR - Error calling AI API: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f700a-10a04a243db0787f4775068b;a50a1edc-505f-4c65-91c1-abd1959d0187)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.
+Traceback (most recent call last):
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 407, in hf_raise_for_status
+    response.raise_for_status()
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\requests\models.py", line 1021, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "c:\Users\Excel\Desktop\Github Projects\TheFactory\src\ai_engine.py", line 47, in get_ai_response
+    completion = client.chat.completions.create(
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 919, in chat_completion
+    data = self._inner_post(request_parameters, stream=stream)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 275, in _inner_post
+    hf_raise_for_status(response)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 480, in hf_raise_for_status
+    raise _format(HfHubHTTPError, str(e), response) from e
+huggingface_hub.errors.HfHubHTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f700a-10a04a243db0787f4775068b;a50a1edc-505f-4c65-91c1-abd1959d0187)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.
+2025-12-15 04:18:50,841 - ERROR - Error calling AI API: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f700b-4160610b08bcf0e444046fa1;766c3588-bf43-4cce-9dee-f23ab344425e)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.
+Traceback (most recent call last):
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 407, in hf_raise_for_status
+    response.raise_for_status()
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\requests\models.py", line 1021, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "c:\Users\Excel\Desktop\Github Projects\TheFactory\src\ai_engine.py", line 47, in get_ai_response
+    completion = client.chat.completions.create(
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 919, in chat_completion
+    data = self._inner_post(request_parameters, stream=stream)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 275, in _inner_post
+    hf_raise_for_status(response)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 480, in hf_raise_for_status
+    raise _format(HfHubHTTPError, str(e), response) from e
+huggingface_hub.errors.HfHubHTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f700b-4160610b08bcf0e444046fa1;766c3588-bf43-4cce-9dee-f23ab344425e)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.
+2025-12-15 04:18:51,352 - ERROR - Error calling AI API: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f700b-114537d6638cc39519e3fce3;5be3f32a-2bdb-4fb9-a621-50c0fadc2026)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.
+Traceback (most recent call last):
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 407, in hf_raise_for_status
+    response.raise_for_status()
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\requests\models.py", line 1021, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "c:\Users\Excel\Desktop\Github Projects\TheFactory\src\ai_engine.py", line 47, in get_ai_response
+    completion = client.chat.completions.create(
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 919, in chat_completion
+    data = self._inner_post(request_parameters, stream=stream)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 275, in _inner_post
+    hf_raise_for_status(response)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 480, in hf_raise_for_status
+    raise _format(HfHubHTTPError, str(e), response) from e
+huggingface_hub.errors.HfHubHTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f700b-114537d6638cc39519e3fce3;5be3f32a-2bdb-4fb9-a621-50c0fadc2026)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.
+2025-12-15 04:18:52,394 - ERROR - Error calling AI API: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f700c-59396d0f0df2b5424352c76a;a00226f0-7f94-4db6-8e80-a4f5623ba556)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.
+Traceback (most recent call last):
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 407, in hf_raise_for_status
+    response.raise_for_status()
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\requests\models.py", line 1021, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "c:\Users\Excel\Desktop\Github Projects\TheFactory\src\ai_engine.py", line 47, in get_ai_response
+    completion = client.chat.completions.create(
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 919, in chat_completion
+    data = self._inner_post(request_parameters, stream=stream)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 275, in _inner_post
+    hf_raise_for_status(response)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 480, in hf_raise_for_status
+    raise _format(HfHubHTTPError, str(e), response) from e
+huggingface_hub.errors.HfHubHTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f700c-59396d0f0df2b5424352c76a;a00226f0-7f94-4db6-8e80-a4f5623ba556)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.
+2025-12-15 04:18:53,309 - ERROR - Error calling AI API: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f700d-0aab351525d8132301e02805;f21a75f0-e1ae-4cf9-97ed-04659217f848)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.
+Traceback (most recent call last):
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 407, in hf_raise_for_status
+    response.raise_for_status()
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\requests\models.py", line 1021, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "c:\Users\Excel\Desktop\Github Projects\TheFactory\src\ai_engine.py", line 47, in get_ai_response
+    completion = client.chat.completions.create(
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 919, in chat_completion
+    data = self._inner_post(request_parameters, stream=stream)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 275, in _inner_post
+    hf_raise_for_status(response)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 480, in hf_raise_for_status
+    raise _format(HfHubHTTPError, str(e), response) from e
+huggingface_hub.errors.HfHubHTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f700d-0aab351525d8132301e02805;f21a75f0-e1ae-4cf9-97ed-04659217f848)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.
+2025-12-15 04:18:53,811 - ERROR - Error calling AI API: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f700e-232d9591718c8f145b11044d;e2d5d850-0118-44a0-8c9b-eb654cc160e5)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.
+Traceback (most recent call last):
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 407, in hf_raise_for_status
+    response.raise_for_status()
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\requests\models.py", line 1021, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "c:\Users\Excel\Desktop\Github Projects\TheFactory\src\ai_engine.py", line 47, in get_ai_response
+    completion = client.chat.completions.create(
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 919, in chat_completion
+    data = self._inner_post(request_parameters, stream=stream)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 275, in _inner_post
+    hf_raise_for_status(response)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 480, in hf_raise_for_status
+    raise _format(HfHubHTTPError, str(e), response) from e
+huggingface_hub.errors.HfHubHTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f700e-232d9591718c8f145b11044d;e2d5d850-0118-44a0-8c9b-eb654cc160e5)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.
+2025-12-15 04:18:54,531 - ERROR - Error calling AI API: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f700e-06a339fe6d80306a1b6ab500;f10c573f-4698-4be4-bc27-6a48a3296b60)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.
+Traceback (most recent call last):
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 407, in hf_raise_for_status
+    response.raise_for_status()
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\requests\models.py", line 1021, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "c:\Users\Excel\Desktop\Github Projects\TheFactory\src\ai_engine.py", line 47, in get_ai_response
+    completion = client.chat.completions.create(
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 919, in chat_completion
+    data = self._inner_post(request_parameters, stream=stream)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 275, in _inner_post
+    hf_raise_for_status(response)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 480, in hf_raise_for_status
+    raise _format(HfHubHTTPError, str(e), response) from e
+huggingface_hub.errors.HfHubHTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f700e-06a339fe6d80306a1b6ab500;f10c573f-4698-4be4-bc27-6a48a3296b60)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.
+2025-12-15 04:18:54,984 - ERROR - Error calling AI API: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f700f-4577732c1bb1121a3f049aad;9bfa8f33-0d01-4505-864a-ac6289785636)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.
+Traceback (most recent call last):
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 407, in hf_raise_for_status
+    response.raise_for_status()
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\requests\models.py", line 1021, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "c:\Users\Excel\Desktop\Github Projects\TheFactory\src\ai_engine.py", line 47, in get_ai_response
+    completion = client.chat.completions.create(
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 919, in chat_completion
+    data = self._inner_post(request_parameters, stream=stream)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 275, in _inner_post
+    hf_raise_for_status(response)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 480, in hf_raise_for_status
+    raise _format(HfHubHTTPError, str(e), response) from e
+huggingface_hub.errors.HfHubHTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f700f-4577732c1bb1121a3f049aad;9bfa8f33-0d01-4505-864a-ac6289785636)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.
+2025-12-15 04:18:55,385 - ERROR - Error calling AI API: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f700f-5233a59f140b7d7a67af129c;d68d8c7f-d989-4c37-9ee7-ea9532ac727f)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.
+Traceback (most recent call last):
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 407, in hf_raise_for_status
+    response.raise_for_status()
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\requests\models.py", line 1021, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "c:\Users\Excel\Desktop\Github Projects\TheFactory\src\ai_engine.py", line 47, in get_ai_response
+    completion = client.chat.completions.create(
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 919, in chat_completion
+    data = self._inner_post(request_parameters, stream=stream)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 275, in _inner_post
+    hf_raise_for_status(response)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 480, in hf_raise_for_status
+    raise _format(HfHubHTTPError, str(e), response) from e
+huggingface_hub.errors.HfHubHTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f700f-5233a59f140b7d7a67af129c;d68d8c7f-d989-4c37-9ee7-ea9532ac727f)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.
+2025-12-15 04:18:55,850 - ERROR - Error calling AI API: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f7010-65994d9c2746fb2729ba6cd9;b65cc48a-e9d3-4d22-9d66-df9223332e73)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.
+Traceback (most recent call last):
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 407, in hf_raise_for_status
+    response.raise_for_status()
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\requests\models.py", line 1021, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "c:\Users\Excel\Desktop\Github Projects\TheFactory\src\ai_engine.py", line 47, in get_ai_response
+    completion = client.chat.completions.create(
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 919, in chat_completion
+    data = self._inner_post(request_parameters, stream=stream)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 275, in _inner_post
+    hf_raise_for_status(response)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 480, in hf_raise_for_status
+    raise _format(HfHubHTTPError, str(e), response) from e
+huggingface_hub.errors.HfHubHTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f7010-65994d9c2746fb2729ba6cd9;b65cc48a-e9d3-4d22-9d66-df9223332e73)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.
+2025-12-15 04:18:56,331 - ERROR - Error calling AI API: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f7010-0b1f1beb52b990a338213b5b;9a84b172-b975-4981-bba8-00b486a2fc21)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.
+Traceback (most recent call last):
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 407, in hf_raise_for_status
+    response.raise_for_status()
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\requests\models.py", line 1021, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "c:\Users\Excel\Desktop\Github Projects\TheFactory\src\ai_engine.py", line 47, in get_ai_response
+    completion = client.chat.completions.create(
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 919, in chat_completion
+    data = self._inner_post(request_parameters, stream=stream)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 275, in _inner_post
+    hf_raise_for_status(response)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 480, in hf_raise_for_status
+    raise _format(HfHubHTTPError, str(e), response) from e
+huggingface_hub.errors.HfHubHTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f7010-0b1f1beb52b990a338213b5b;9a84b172-b975-4981-bba8-00b486a2fc21)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.
+2025-12-15 04:18:56,821 - ERROR - Error calling AI API: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f7011-77bf82b00172632f2d80fd4a;3383b758-636a-4def-b3ba-743c12d68404)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.
+Traceback (most recent call last):
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 407, in hf_raise_for_status
+    response.raise_for_status()
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\requests\models.py", line 1021, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "c:\Users\Excel\Desktop\Github Projects\TheFactory\src\ai_engine.py", line 47, in get_ai_response
+    completion = client.chat.completions.create(
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 919, in chat_completion
+    data = self._inner_post(request_parameters, stream=stream)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 275, in _inner_post
+    hf_raise_for_status(response)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 480, in hf_raise_for_status
+    raise _format(HfHubHTTPError, str(e), response) from e
+huggingface_hub.errors.HfHubHTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f7011-77bf82b00172632f2d80fd4a;3383b758-636a-4def-b3ba-743c12d68404)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.
+2025-12-15 04:18:57,318 - ERROR - Error calling AI API: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f7011-0ef6d4cd36a7fb8923eafae0;b19054e6-fe46-4ce3-8c86-49247c2cc075)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.
+Traceback (most recent call last):
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 407, in hf_raise_for_status
+    response.raise_for_status()
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\requests\models.py", line 1021, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "c:\Users\Excel\Desktop\Github Projects\TheFactory\src\ai_engine.py", line 47, in get_ai_response
+    completion = client.chat.completions.create(
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 919, in chat_completion
+    data = self._inner_post(request_parameters, stream=stream)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 275, in _inner_post
+    hf_raise_for_status(response)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 480, in hf_raise_for_status
+    raise _format(HfHubHTTPError, str(e), response) from e
+huggingface_hub.errors.HfHubHTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f7011-0ef6d4cd36a7fb8923eafae0;b19054e6-fe46-4ce3-8c86-49247c2cc075)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.
+2025-12-15 04:18:58,305 - ERROR - Error calling AI API: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f7012-4663cbae0343f8c92c764628;2f020a77-290e-4461-9779-e73e33933d1f)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.
+Traceback (most recent call last):
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 407, in hf_raise_for_status
+    response.raise_for_status()
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\requests\models.py", line 1021, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "c:\Users\Excel\Desktop\Github Projects\TheFactory\src\ai_engine.py", line 47, in get_ai_response
+    completion = client.chat.completions.create(
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 919, in chat_completion
+    data = self._inner_post(request_parameters, stream=stream)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 275, in _inner_post
+    hf_raise_for_status(response)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 480, in hf_raise_for_status
+    raise _format(HfHubHTTPError, str(e), response) from e
+huggingface_hub.errors.HfHubHTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f7012-4663cbae0343f8c92c764628;2f020a77-290e-4461-9779-e73e33933d1f)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.
+2025-12-15 04:18:58,753 - ERROR - Error calling AI API: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f7013-281ec5ea14d368e254a098e9;0cd346b5-6c3f-43a5-9005-6b5ce417e4c7)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.
+Traceback (most recent call last):
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 407, in hf_raise_for_status
+    response.raise_for_status()
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\requests\models.py", line 1021, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "c:\Users\Excel\Desktop\Github Projects\TheFactory\src\ai_engine.py", line 47, in get_ai_response
+    completion = client.chat.completions.create(
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 919, in chat_completion
+    data = self._inner_post(request_parameters, stream=stream)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 275, in _inner_post
+    hf_raise_for_status(response)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 480, in hf_raise_for_status
+    raise _format(HfHubHTTPError, str(e), response) from e
+huggingface_hub.errors.HfHubHTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f7013-281ec5ea14d368e254a098e9;0cd346b5-6c3f-43a5-9005-6b5ce417e4c7)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.
+2025-12-15 04:18:59,269 - ERROR - Error calling AI API: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f7013-175677654bb46b25797fed7b;0e5461d1-6c48-48d3-b56c-f4a2b499039e)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.
+Traceback (most recent call last):
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 407, in hf_raise_for_status
+    response.raise_for_status()
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\requests\models.py", line 1021, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "c:\Users\Excel\Desktop\Github Projects\TheFactory\src\ai_engine.py", line 47, in get_ai_response
+    completion = client.chat.completions.create(
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 919, in chat_completion
+    data = self._inner_post(request_parameters, stream=stream)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 275, in _inner_post
+    hf_raise_for_status(response)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 480, in hf_raise_for_status
+    raise _format(HfHubHTTPError, str(e), response) from e
+huggingface_hub.errors.HfHubHTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f7013-175677654bb46b25797fed7b;0e5461d1-6c48-48d3-b56c-f4a2b499039e)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.
+2025-12-15 04:18:59,788 - ERROR - Error calling AI API: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f7014-31a318a131bcdf6424db2cea;ad13e24b-fea0-4641-88f7-9b89d02a0de2)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.
+Traceback (most recent call last):
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 407, in hf_raise_for_status
+    response.raise_for_status()
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\requests\models.py", line 1021, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "c:\Users\Excel\Desktop\Github Projects\TheFactory\src\ai_engine.py", line 47, in get_ai_response
+    completion = client.chat.completions.create(
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 919, in chat_completion
+    data = self._inner_post(request_parameters, stream=stream)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 275, in _inner_post
+    hf_raise_for_status(response)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 480, in hf_raise_for_status
+    raise _format(HfHubHTTPError, str(e), response) from e
+huggingface_hub.errors.HfHubHTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f7014-31a318a131bcdf6424db2cea;ad13e24b-fea0-4641-88f7-9b89d02a0de2)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.
+2025-12-15 04:19:00,336 - ERROR - Error calling AI API: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f7014-50ac4d336781bf5e222a6f90;3e755330-21af-4076-96bc-808906c24f44)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.
+Traceback (most recent call last):
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 407, in hf_raise_for_status
+    response.raise_for_status()
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\requests\models.py", line 1021, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "c:\Users\Excel\Desktop\Github Projects\TheFactory\src\ai_engine.py", line 47, in get_ai_response
+    completion = client.chat.completions.create(
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 919, in chat_completion
+    data = self._inner_post(request_parameters, stream=stream)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 275, in _inner_post
+    hf_raise_for_status(response)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 480, in hf_raise_for_status
+    raise _format(HfHubHTTPError, str(e), response) from e
+huggingface_hub.errors.HfHubHTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f7014-50ac4d336781bf5e222a6f90;3e755330-21af-4076-96bc-808906c24f44)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.
+2025-12-15 04:19:00,872 - ERROR - Error calling AI API: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f7015-266568c2654ab7b216bbc954;920006b7-8947-4ade-90aa-ad07e44c5b7f)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.
+Traceback (most recent call last):
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 407, in hf_raise_for_status
+    response.raise_for_status()
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\requests\models.py", line 1021, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "c:\Users\Excel\Desktop\Github Projects\TheFactory\src\ai_engine.py", line 47, in get_ai_response
+    completion = client.chat.completions.create(
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 919, in chat_completion
+    data = self._inner_post(request_parameters, stream=stream)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 275, in _inner_post
+    hf_raise_for_status(response)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 480, in hf_raise_for_status
+    raise _format(HfHubHTTPError, str(e), response) from e
+huggingface_hub.errors.HfHubHTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f7015-266568c2654ab7b216bbc954;920006b7-8947-4ade-90aa-ad07e44c5b7f)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.
+2025-12-15 04:19:01,481 - ERROR - Error calling AI API: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f7015-7a7c4c1a7a0e644a251eecbf;f8991639-4660-4e40-bb01-bd4cd1448e00)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.
+Traceback (most recent call last):
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 407, in hf_raise_for_status
+    response.raise_for_status()
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\requests\models.py", line 1021, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "c:\Users\Excel\Desktop\Github Projects\TheFactory\src\ai_engine.py", line 47, in get_ai_response
+    completion = client.chat.completions.create(
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 919, in chat_completion
+    data = self._inner_post(request_parameters, stream=stream)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 275, in _inner_post
+    hf_raise_for_status(response)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 480, in hf_raise_for_status
+    raise _format(HfHubHTTPError, str(e), response) from e
+huggingface_hub.errors.HfHubHTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f7015-7a7c4c1a7a0e644a251eecbf;f8991639-4660-4e40-bb01-bd4cd1448e00)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.
+2025-12-15 04:19:02,367 - ERROR - Error calling AI API: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f7016-674df15957ec5f140bad386d;e69cbdb9-0793-4c2f-bc07-78c2b136873b)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.
+Traceback (most recent call last):
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 407, in hf_raise_for_status
+    response.raise_for_status()
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\requests\models.py", line 1021, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "c:\Users\Excel\Desktop\Github Projects\TheFactory\src\ai_engine.py", line 47, in get_ai_response
+    completion = client.chat.completions.create(
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 919, in chat_completion
+    data = self._inner_post(request_parameters, stream=stream)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 275, in _inner_post
+    hf_raise_for_status(response)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 480, in hf_raise_for_status
+    raise _format(HfHubHTTPError, str(e), response) from e
+huggingface_hub.errors.HfHubHTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f7016-674df15957ec5f140bad386d;e69cbdb9-0793-4c2f-bc07-78c2b136873b)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.
+2025-12-15 04:19:02,907 - ERROR - Error calling AI API: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f7017-40a9639a6c00beca492aa41c;9d7eea66-b1b1-4952-a5a5-0c3a1020e93c)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.
+Traceback (most recent call last):
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 407, in hf_raise_for_status
+    response.raise_for_status()
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\requests\models.py", line 1021, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "c:\Users\Excel\Desktop\Github Projects\TheFactory\src\ai_engine.py", line 47, in get_ai_response
+    completion = client.chat.completions.create(
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 919, in chat_completion
+    data = self._inner_post(request_parameters, stream=stream)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 275, in _inner_post
+    hf_raise_for_status(response)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 480, in hf_raise_for_status
+    raise _format(HfHubHTTPError, str(e), response) from e
+huggingface_hub.errors.HfHubHTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f7017-40a9639a6c00beca492aa41c;9d7eea66-b1b1-4952-a5a5-0c3a1020e93c)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.
+2025-12-15 04:19:03,480 - ERROR - Error calling AI API: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f7017-32ad1cee178db76413862b96;7763a3ec-92a9-40a4-a24c-0e42285059f6)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.
+Traceback (most recent call last):
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 407, in hf_raise_for_status
+    response.raise_for_status()
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\requests\models.py", line 1021, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "c:\Users\Excel\Desktop\Github Projects\TheFactory\src\ai_engine.py", line 47, in get_ai_response
+    completion = client.chat.completions.create(
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 919, in chat_completion
+    data = self._inner_post(request_parameters, stream=stream)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 275, in _inner_post
+    hf_raise_for_status(response)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 480, in hf_raise_for_status
+    raise _format(HfHubHTTPError, str(e), response) from e
+huggingface_hub.errors.HfHubHTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f7017-32ad1cee178db76413862b96;7763a3ec-92a9-40a4-a24c-0e42285059f6)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.
+2025-12-15 04:19:04,019 - ERROR - Error calling AI API: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f7018-6e70973575b31ad9083e149a;3ad66670-d4ea-42f8-8a9e-4b4e42b2189c)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.
+Traceback (most recent call last):
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 407, in hf_raise_for_status
+    response.raise_for_status()
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\requests\models.py", line 1021, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "c:\Users\Excel\Desktop\Github Projects\TheFactory\src\ai_engine.py", line 47, in get_ai_response
+    completion = client.chat.completions.create(
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 919, in chat_completion
+    data = self._inner_post(request_parameters, stream=stream)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 275, in _inner_post
+    hf_raise_for_status(response)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 480, in hf_raise_for_status
+    raise _format(HfHubHTTPError, str(e), response) from e
+huggingface_hub.errors.HfHubHTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f7018-6e70973575b31ad9083e149a;3ad66670-d4ea-42f8-8a9e-4b4e42b2189c)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.
+2025-12-15 04:19:04,547 - ERROR - Error calling AI API: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f7019-563e08c046a64df12cfa7c9a;5a3bb09c-8547-4399-af6b-baaa11f498d1)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.
+Traceback (most recent call last):
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 407, in hf_raise_for_status
+    response.raise_for_status()
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\requests\models.py", line 1021, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "c:\Users\Excel\Desktop\Github Projects\TheFactory\src\ai_engine.py", line 47, in get_ai_response
+    completion = client.chat.completions.create(
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 919, in chat_completion
+    data = self._inner_post(request_parameters, stream=stream)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 275, in _inner_post
+    hf_raise_for_status(response)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 480, in hf_raise_for_status
+    raise _format(HfHubHTTPError, str(e), response) from e
+huggingface_hub.errors.HfHubHTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f7019-563e08c046a64df12cfa7c9a;5a3bb09c-8547-4399-af6b-baaa11f498d1)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.
+2025-12-15 04:19:05,020 - ERROR - Error calling AI API: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f7019-34657a2d4a9eac0975150328;2973ff11-3893-4ce5-a5f7-76c0057963f3)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.
+Traceback (most recent call last):
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 407, in hf_raise_for_status
+    response.raise_for_status()
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\requests\models.py", line 1021, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "c:\Users\Excel\Desktop\Github Projects\TheFactory\src\ai_engine.py", line 47, in get_ai_response
+    completion = client.chat.completions.create(
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 919, in chat_completion
+    data = self._inner_post(request_parameters, stream=stream)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 275, in _inner_post
+    hf_raise_for_status(response)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 480, in hf_raise_for_status
+    raise _format(HfHubHTTPError, str(e), response) from e
+huggingface_hub.errors.HfHubHTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f7019-34657a2d4a9eac0975150328;2973ff11-3893-4ce5-a5f7-76c0057963f3)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.
+2025-12-15 04:19:05,509 - ERROR - Error calling AI API: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f7019-409c82ee4c4ddf4c31fcef99;26890fed-cf40-4841-8aa5-15a12ceac77e)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.
+Traceback (most recent call last):
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 407, in hf_raise_for_status
+    response.raise_for_status()
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\requests\models.py", line 1021, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "c:\Users\Excel\Desktop\Github Projects\TheFactory\src\ai_engine.py", line 47, in get_ai_response
+    completion = client.chat.completions.create(
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 919, in chat_completion
+    data = self._inner_post(request_parameters, stream=stream)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 275, in _inner_post
+    hf_raise_for_status(response)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 480, in hf_raise_for_status
+    raise _format(HfHubHTTPError, str(e), response) from e
+huggingface_hub.errors.HfHubHTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f7019-409c82ee4c4ddf4c31fcef99;26890fed-cf40-4841-8aa5-15a12ceac77e)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.
+2025-12-15 04:19:05,971 - ERROR - Error calling AI API: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f701a-04528b931ad78a966e08bbc9;d9586386-d7ed-49fb-9f94-7cc7b1707264)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.
+Traceback (most recent call last):
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 407, in hf_raise_for_status
+    response.raise_for_status()
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\requests\models.py", line 1021, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "c:\Users\Excel\Desktop\Github Projects\TheFactory\src\ai_engine.py", line 47, in get_ai_response
+    completion = client.chat.completions.create(
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 919, in chat_completion
+    data = self._inner_post(request_parameters, stream=stream)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 275, in _inner_post
+    hf_raise_for_status(response)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 480, in hf_raise_for_status
+    raise _format(HfHubHTTPError, str(e), response) from e
+huggingface_hub.errors.HfHubHTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f701a-04528b931ad78a966e08bbc9;d9586386-d7ed-49fb-9f94-7cc7b1707264)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.
+2025-12-15 04:19:07,063 - ERROR - Error calling AI API: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f701b-4a0d18c3378cfef277886138;133dbb39-d4e4-4f0f-aa88-7f3d10323f65)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.
+Traceback (most recent call last):
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 407, in hf_raise_for_status
+    response.raise_for_status()
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\requests\models.py", line 1021, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "c:\Users\Excel\Desktop\Github Projects\TheFactory\src\ai_engine.py", line 47, in get_ai_response
+    completion = client.chat.completions.create(
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 919, in chat_completion
+    data = self._inner_post(request_parameters, stream=stream)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\inference\_client.py", line 275, in _inner_post
+    hf_raise_for_status(response)
+  File "C:\Users\Excel\AppData\Local\Programs\Python\Python39\lib\site-packages\huggingface_hub\utils\_http.py", line 480, in hf_raise_for_status
+    raise _format(HfHubHTTPError, str(e), response) from e
+huggingface_hub.errors.HfHubHTTPError: 402 Client Error: Payment Required for url: https://router.huggingface.co/together/v1/chat/completions (Request ID: Root=1-693f701b-4a0d18c3378cfef277886138;133dbb39-d4e4-4f0f-aa88-7f3d10323f65)
+
+You have reached the free monthly usage limit for together. Add pre-paid credits to your account to continue using together.

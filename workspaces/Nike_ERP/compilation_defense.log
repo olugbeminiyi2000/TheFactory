@@ -1,0 +1,450 @@
+
+=== [2025-12-15 04:18:38] ATTEMPT 1/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (c:\Users\Excel\Desktop\Github Projects\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-15 04:18:38] ATTEMPT 2/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (c:\Users\Excel\Desktop\Github Projects\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-15 04:18:39] ATTEMPT 3/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (c:\Users\Excel\Desktop\Github Projects\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-15 04:18:40] ATTEMPT 4/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (c:\Users\Excel\Desktop\Github Projects\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-15 04:18:40] ATTEMPT 5/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (c:\Users\Excel\Desktop\Github Projects\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-15 04:18:41] ATTEMPT 6/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (c:\Users\Excel\Desktop\Github Projects\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-15 04:18:41] ATTEMPT 7/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (c:\Users\Excel\Desktop\Github Projects\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-15 04:18:42] ATTEMPT 8/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (c:\Users\Excel\Desktop\Github Projects\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-15 04:18:42] ATTEMPT 9/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (c:\Users\Excel\Desktop\Github Projects\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-15 04:18:43] ATTEMPT 10/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (c:\Users\Excel\Desktop\Github Projects\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-15 04:18:43] ATTEMPT 11/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (c:\Users\Excel\Desktop\Github Projects\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-15 04:18:44] ATTEMPT 12/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (c:\Users\Excel\Desktop\Github Projects\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-15 04:18:44] ATTEMPT 13/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (c:\Users\Excel\Desktop\Github Projects\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-15 04:18:45] ATTEMPT 14/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (c:\Users\Excel\Desktop\Github Projects\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-15 04:18:46] ATTEMPT 15/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (c:\Users\Excel\Desktop\Github Projects\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-15 04:18:46] ATTEMPT 16/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (c:\Users\Excel\Desktop\Github Projects\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-15 04:18:46] ATTEMPT 17/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (c:\Users\Excel\Desktop\Github Projects\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-15 04:18:47] ATTEMPT 18/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (c:\Users\Excel\Desktop\Github Projects\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-15 04:18:48] ATTEMPT 19/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (c:\Users\Excel\Desktop\Github Projects\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-15 04:18:48] ATTEMPT 20/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (c:\Users\Excel\Desktop\Github Projects\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-15 04:18:49] ATTEMPT 21/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (c:\Users\Excel\Desktop\Github Projects\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-15 04:18:49] ATTEMPT 22/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (c:\Users\Excel\Desktop\Github Projects\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-15 04:18:50] ATTEMPT 23/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (c:\Users\Excel\Desktop\Github Projects\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-15 04:18:50] ATTEMPT 24/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (c:\Users\Excel\Desktop\Github Projects\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-15 04:18:51] ATTEMPT 25/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (c:\Users\Excel\Desktop\Github Projects\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-15 04:18:52] ATTEMPT 26/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (c:\Users\Excel\Desktop\Github Projects\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-15 04:18:53] ATTEMPT 27/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (c:\Users\Excel\Desktop\Github Projects\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-15 04:18:53] ATTEMPT 28/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (c:\Users\Excel\Desktop\Github Projects\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-15 04:18:54] ATTEMPT 29/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (c:\Users\Excel\Desktop\Github Projects\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-15 04:18:54] ATTEMPT 30/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (c:\Users\Excel\Desktop\Github Projects\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-15 04:18:55] ATTEMPT 31/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (c:\Users\Excel\Desktop\Github Projects\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-15 04:18:55] ATTEMPT 32/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (c:\Users\Excel\Desktop\Github Projects\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-15 04:18:56] ATTEMPT 33/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (c:\Users\Excel\Desktop\Github Projects\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-15 04:18:56] ATTEMPT 34/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (c:\Users\Excel\Desktop\Github Projects\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-15 04:18:57] ATTEMPT 35/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (c:\Users\Excel\Desktop\Github Projects\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-15 04:18:58] ATTEMPT 36/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (c:\Users\Excel\Desktop\Github Projects\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-15 04:18:58] ATTEMPT 37/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (c:\Users\Excel\Desktop\Github Projects\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-15 04:18:59] ATTEMPT 38/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (c:\Users\Excel\Desktop\Github Projects\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-15 04:18:59] ATTEMPT 39/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (c:\Users\Excel\Desktop\Github Projects\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-15 04:19:00] ATTEMPT 40/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (c:\Users\Excel\Desktop\Github Projects\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-15 04:19:00] ATTEMPT 41/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (c:\Users\Excel\Desktop\Github Projects\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-15 04:19:01] ATTEMPT 42/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (c:\Users\Excel\Desktop\Github Projects\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-15 04:19:02] ATTEMPT 43/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (c:\Users\Excel\Desktop\Github Projects\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-15 04:19:02] ATTEMPT 44/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (c:\Users\Excel\Desktop\Github Projects\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-15 04:19:03] ATTEMPT 45/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (c:\Users\Excel\Desktop\Github Projects\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-15 04:19:04] ATTEMPT 46/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (c:\Users\Excel\Desktop\Github Projects\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-15 04:19:04] ATTEMPT 47/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (c:\Users\Excel\Desktop\Github Projects\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-15 04:19:05] ATTEMPT 48/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (c:\Users\Excel\Desktop\Github Projects\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-15 04:19:05] ATTEMPT 49/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (c:\Users\Excel\Desktop\Github Projects\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
+
+=== [2025-12-15 04:19:05] ATTEMPT 50/50 ===
+STDOUT:
+
+STDERR:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'app' from 'backend.main' (c:\Users\Excel\Desktop\Github Projects\TheFactory\workspaces\Nike_ERP\backend\main.py)
+
